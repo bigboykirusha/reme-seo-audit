@@ -8,7 +8,7 @@ const filters={priority:'',status:'',phase:'',q:'',view:'list'};
 function originalPlan() {
   return {start:'',log:[],tasks:planRows.map(r=>({
     id:r[0].toLowerCase(), name:r[2], who:r[5], note:'', priority:r[1],
-    status:Math.max(0,statusNames.indexOf(r[3])), done:'', due:'',
+    status:Math.max(0,statusNames.indexOf(r[3])), done:r[3]==='Готово'?audit.release.date:'', due:'',
     stage:phaseOf(Number(r[4].split('–')[1]))
   }))};
 }
@@ -19,7 +19,7 @@ function taskDetails(id) {
   return `<div class="evidence">
     <div class="spread"><div class="inline">${priorityTag(row[1])}<strong>${row[0]}</strong>${esc(row[12])}</div>
       <small>Дни ${row[4]}</small></div>
-    ${[['Основание',6],['Что сделать',7],['Критерий приёмки',8],['Понадобится',10]].map(([title,i])=>`<div><h3>${title}</h3><p>${esc(row[i])}</p></div>`).join('')}
+    ${[['До начала работ',6],['Результат и следующий шаг',7],['Как проверить',8],['Контроль',10]].map(([title,i])=>`<div><h3>${title}</h3><p>${esc(row[i])}</p></div>`).join('')}
     ${dataLink(row[9],'Данные · '+row[9])}
   </div>`;
 }

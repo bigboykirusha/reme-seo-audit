@@ -1,5 +1,6 @@
 'use strict';
 
+const release = audit.release;
 const traffic = datasets.get('Трафик').rows;
 const indexRows = datasets.get('Индекс').rows.filter(r=>['Основная','Магазин','Статьи'].includes(r[1]));
 const inSearch = indexRows.filter(r=>r[3]==='SEARCHABLE').length;
@@ -25,17 +26,17 @@ const topics=[
   {
     name:'Реклама и переходы', summary:"Два адреса дали 67,4% просмотров «404»",
     text:"У старой страницы пигментации 96 просмотров «404», у /offers — 55. Из 86 входов на первый адрес 85 отмечены меткой кампании 95987811083.",
-    decision:"Сверить объявления и настроить 301. В копии блога «Акции» ведут на /#service. Сразу за якорем идёт блок специальных предложений.",
+    decision:"Ссылки «Сайт» и «Акции» исправлены. Для пигментации включён 301. У варианта со слешем ещё встречается 404. В Директе нужно заменить исходную ссылку.",
     ids:[1,2,3,10,11], tables:['Ошибки 404','Переадресации','Ссылки в HTML','Входы']
   },{
     name:'Индексация', summary:"В Яндексе есть 37 из 39 страниц услуг",
     text:"Из 127 адресов в картах сайта в поиске 89. У 34 статус LOW_DEMAND, у Bellarti выбран другой адрес, у трёх статей статус неизвестен.",
-    decision:"Исправить адрес Bellarti. Проверить три статьи и девять адресов вне карт, которые возвращают 404.",
+    decision:`Основной адрес Bellarti исправлен. Вебмастер принял ${release.queue} адресов на переобход. Результаты поиска сверху относятся к периоду до изменений.`,
     ids:[6,21,22,27,31,33],tables:['Индекс','Вне карт','Движение в поиске','Обход','Метаданные']
   },{
-    name:'Онлайн-запись и телефоны',summary:"У двух ссылок на запись не указан номер клиники",
-    text:"В статье о блефаропластике пропущен orgid. Запись из Яндекса ведёт на удаление новообразования от 4 500 ₽. На 64 страницах подпись телефона отличается от номера набора.",
-    decision:"Проверен общий вход в SQNS с orgid=15452. Для сайта согласован единый телефон. При запуске сверить цель Метрики и подмену по каналам.",
+    name:'Онлайн-запись и телефоны',summary:`Обновлено ${release.calls} из 343 ссылок на звонок`,
+    text:`${release.post} Общая кнопка Яндекса открывает одну процедуру от 4 500 ₽.`,
+    decision:"Номер сайта приведён к +7 499 649-80-58. Цель Метрики обновлена. Для общей кнопки в Картах проверена прямая ссылка на выбор услуги.",
     ids:[4,5,7,19],tables:['Запись','Контакты','Контакты по блокам','Кнопки на телефоне']
   },{
     name:'Метрика и заявки',summary:"Два визита с экраном завершения записи",
@@ -55,12 +56,12 @@ const topics=[
   },{
     name:'Запросы и содержание',summary:"Три страницы получили 1 117 показов без кликов",
     text:"С 28 ноября по 11 декабря у страницы удаления сосудов 529 показов, коррекции бровей — 300, RSL — 288. У Morpheus8 четыре клика на 710 показов.",
-    decision:"Проверить позиции и заголовки этих услуг. Заполнить страницу гипергидроза. Для 39 услуг есть проекты заголовков и описаний.",
+    decision:`Обновлены заголовки и описания ${release.seo} страниц. На странице гипергидроза вместо заглушки размещены ссылка на прайс и прямая запись. Проверить клики после переобхода.`,
     ids:[20,25,26,29,30,32],tables:['Поиск','Фразы','Спрос и конкуренты','Редактура','Проекты метатегов']
   },{
-    name:'Мобильный сайт и скорость',summary:"На 27 страницах содержимое выходит за край экрана",
+    name:'Мобильный сайт и скорость',summary:'Исправлены 40 заголовков и две формы на 31 странице',
     text:"В тесте 13 декабря при ширине 390 пикселей блок Morpheus8 вышел за край на 144 пикселя. На главной медиана LCP по трём мобильным замерам — 15 секунд.",
-    decision:"Сначала проверить кнопки записи, ширину блоков и загрузку главной. Повторить тест на шести ширинах экрана.",
+    decision:'Сохранены 92 пары снимков одинаковой ширины. В 83 случаях был виден дефект, после правки он не повторился. Скорость главной проверяется отдельно.',
     ids:[23,24],tables:['Мобильный сайт','Скорость','Кнопки на телефоне']
   }
 ];
@@ -73,30 +74,30 @@ function auditView(section) {
     <div class="findings">${topics.map((t,i)=>`<article class="surface block finding" id="finding-${i+1}">
       <div class="label">0${i+1} / ${t.name}</div>
       <h2>${t.summary}</h2><p>${t.text}</p>
-      <div class="decision"><h3>Что сделать</h3><p>${t.decision}</p></div>
+      <div class="decision"><h3>Результат и следующий шаг</h3><p>${t.decision}</p>${i===7?'<a class="text-link" href="before-after.html">Сравнить снимки</a>':''}</div>
       <div class="task-links"><b>Задачи</b>${t.ids.map(id=>taskLink(id)).join('')}</div>
       <div class="link-row">${t.tables.map(n=>dataLink(n)).join('')}</div>
     </article>`).join('')}</div></div>`;
 }
 const firstSteps=[
   {
-    title:'Реклама и ссылки',
-    why:'86 входов на старый адрес удаления пигментации за 28 дней.',
-    action:'В черновиках исправлены «Акции» и «Сайт». Редирект проверен локально. Осталось включить его и сверить рекламу.',
-    check:'Переход открывает нужную страницу без ошибки 404. Метки рекламы сохраняются.',
-    tasks:[1,2,3]
+    title:'Мобильная вёрстка',
+    why:'Обрезались заголовки и подписи согласия под формами.',
+    action:'На 31 странице исправили 40 заголовков и две формы. В 92 сравнениях после правки текст не обрезается.',
+    check:'Галерея содержит снимки блоков по исходным и обновлённым версиям сайта. Ширина в каждой паре одинакова.',
+    tasks:[23,24]
   },{
-    title:'Онлайн-запись',
-    why:'В двух ссылках из статьи пропущен идентификатор клиники в SQNS.',
-    action:'Две ссылки в копии статьи исправлены. Для Карт и Яндекс Врачей проверена запись без выбора процедуры.',
-    check:'Открывается запись в Re’Me без заранее выбранной процедуры.',
-    tasks:[4,7]
+    title:'Ссылки и запись',
+    why:'Старый адрес пигментации дал 86 входов за 28 дней.',
+    action:'Исправили «Сайт», «Акции» и ссылки в мужском меню. Основной редирект работает. Адрес со слешем иногда даёт 404.',
+    check:release.post,
+    tasks:[1,2,3,4,7]
   },{
-    title:'Страница Bellarti',
-    why:'В canonical и og:url есть пробелы. Яндекс выбрал другой URL.',
-    action:'В черновике исправлены адреса для поиска и соцсетей. После публикации нужен повторный обход Яндекса.',
-    check:'Оба адреса ведут на страницу услуги. После обхода сверить выбор Яндекса.',
-    tasks:[6]
+    title:'Поиск Яндекса',
+    why:'В адресе Bellarti были пробелы. У трёх услуг было 1 117 показов без кликов.',
+    action:`Исправили основной адрес Bellarti и обновили метатеги на ${release.seo} страницах. Яндекс принял ${release.queue} адресов на переобход.`,
+    check:'Включение в поиск и рост кликов проверяются отдельно после обхода.',
+    tasks:[6,25]
   }
 ];
 const requestText=`Добрый день! Просьба передать коллегам две правки.
@@ -112,21 +113,21 @@ function taskLink(id,label) {
   return `<button type="button" data-action="inspect" data-id="${key}" aria-label="${esc(r[0]+' '+r[2])}" title="${esc(r[2])}">${esc(label||r[0])}</button>`;
 }
 function accessView() {
-  return `${pageTitle('Что передать клинике','Правки сайта и Bellarti подготовлены в копиях. Для Директа и карточки нужны действия их владельцев.')}
+  return `${pageTitle('Что передать клинике','Остались две внешние задачи. Доступ к Тильде, Метрике и Вебмастеру уже есть.')}
     <article class="surface block message"><div class="spread"><h2>Сообщение для Re’Me</h2><button type="button" class="btn primary" data-action="copy">${icon('copy')}Скопировать</button></div>
     <p id="request-text">${esc(requestText)}</p></article>
     <div class="link-row section"><a class="btn" href="#plan/P0">${icon('list')}Задачи первого этапа</a>${dataLink('Контакты')}${dataLink('Ошибки 404')}${dataLink('Запись')}</div>`;
 }
 function hero() {
-  const two=traffic[10][2]+traffic[11][2];
+  const count=release.checked;
   return `<section class="hero">
     ${silk()}
     <div class="hero-copy">
       <div class="stamp"><span>reme-clinic.ru</span><i></i><time datetime="2026-12-14">14 декабря 2026</time></div>
       <h1>SEO-аудит <em>Re’Me</em></h1>
-      <p>На старый адрес удаления пигментации и ссылку «Акции» пришлось <strong>${two} из ${traffic[9][2]} просмотров «404»</strong> за 28 дней. Исправления подготовлены в копиях.</p>
-      <div class="actions"><a href="#flow" class="btn light">${icon('file')}Сообщение клинике</a>
-      <a class="btn ghost" href="#plan/P0">Срочные задачи (${urgentRows.length})</a></div>
+      <p>Проверено после публикации <strong>${count} стр.</strong> Исправлены мобильные формы и заголовки. На переобход в Яндекс отправлено <strong>${release.queue} адресов</strong>.</p>
+      <div class="actions"><a href="before-after.html" class="btn light">${icon('file')}До и после · 92 пары</a>
+      <a class="btn ghost" href="#plan/P0">Срочные задачи</a></div>
     </div>
   </section>`;
 }
@@ -169,7 +170,7 @@ function indexChart() {
   }
   return `<article class="surface block">
     <div class="spread"><h3>Индексация в Яндексе</h3><a class="text-link" href="${dataPath('Индекс')}">По адресам</a></div>
-    <p class="subtle">Срез Вебмастера от 14 декабря</p>
+    <p class="subtle">Срез Вебмастера до переобхода</p>
     <div class="ring-layout"><div class="ring" aria-hidden="true" style="background:conic-gradient(${segments.join(',')})"><div>
       <b>${percent(inSearch/indexRows.length)}</b><span>в поиске</span>
     </div></div><ul class="index-legend">${legend.join('')}</ul></div>
@@ -183,14 +184,14 @@ function nextSteps(){
     <details><summary>Причина и проверка</summary><p>${step.why}</p><p>${step.check}</p></details>
   </article>`).join('');
   return `<section class="section phase-one"><div class="section-head">
-      <h2>Первый этап</h2><span class="caption">Публикация на сайте клиники после согласования</span></div>
+      <h2>Что изменилось</h2><a class="text-link" href="#flow">Две задачи для клиники ↗</a></div>
     <div class="steps">${steps}</div>
-    <div class="decision phone-hold"><div class="task-links">${taskLink(5)}</div><p><strong>Единый номер +7 499 649-80-58.</strong> В локальных копиях исправлены 343 ссылки звонка на 72 страницах. Перед запуском сверим цель Метрики.</p></div>
-    <p class="after-phase"><strong>Затем</strong> сверим <a class="text-link" href="${dataPath('Расхождения цен')}">35 расхождений в ценах</a> и <a class="text-link" href="${dataPath('Специалисты')}">карточки специалистов</a> по полученным файлам.</p>
+    <div class="decision phone-hold"><div class="task-links">${taskLink(5)}</div><p><strong>Единый номер +7 499 649-80-58.</strong> Исправлено ${release.calls} из 343 ссылок на звонок. Цель Метрики обновлена.${release.phoneNext}</p></div>
+    <p class="after-phase"><strong>Далее</strong> — переходы из Яндекса, <a class="text-link" href="${dataPath('Расхождения цен')}">35 расхождений с прайсом</a> и <a class="text-link" href="${dataPath('Специалисты')}">карточки специалистов</a>.</p>
   </section>`;
 }
 function overview(){
   return `${hero()}${nextSteps()}<section class="section"><div class="section-head">
-    <h2>Основные показатели</h2><span class="caption">Метрика за 16 ноября — 13 декабря 2026</span>
+    <h2>Показатели до правок</h2><span class="caption">Метрика за 16 ноября — 13 декабря 2026</span>
     </div>${kpis()}<div class="pair charts">${barChart()}${indexChart()}</div></section>`;
 }
