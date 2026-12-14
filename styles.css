@@ -150,6 +150,24 @@ footer {border-top:1px solid #d3e1dc;padding:25px 0 40px;color:var(--muted);font
 footer strong {font:24px var(--serif);color:var(--forest);margin-right:14px}
 footer a {color:var(--green)}
 
+.phase-one .step-meta {margin-bottom:12px}
+.phase-one .task-links {margin:0;gap:5px}
+.phase-one .task-links button {font-size:13px;padding:5px 8px}
+.phase-one .steps article>p {margin:10px 0 16px}
+.phase-one details {margin-top:auto;width:100%;border-top:1px solid var(--border);padding-top:12px}
+.phase-one summary {font-size:14px;color:var(--green);cursor:pointer;font-weight:600}
+.phase-one details p {font-size:14px;margin:10px 0 0}
+.phone-hold {display:flex;align-items:center;gap:12px;background:#e6f1eb;margin:15px 0 8px;padding:14px 18px}
+.phone-hold .task-links button {background:white}
+.after-phase {padding:0 4px;font-size:15px}
+.after-phase .text-link {display:inline;font-size:inherit}
+@media(max-width:580px){
+  .phase-one .section-head .caption {max-width:330px}
+  .phone-hold {align-items:start;padding:14px}
+  .phase-one .step-meta {margin-bottom:8px}
+}
+@media print {.phase-one details {display:none}}
+
 /* Findings, requests and links to evidence */
 .heading {padding:15px 0 28px}
 .heading p {margin-top:14px;max-width:860px;font-size:17px;line-height:1.55;color:var(--muted)}
@@ -367,7 +385,7 @@ progress::-moz-progress-bar {background:var(--green)}
   .hero-copy {width:100%}
   .hero h1 {font-size:clamp(33px,9vw,47px);margin:17px 0}
   .stamp {font-size:13px;gap:10px}
-  .silk {width:56%;top:-46%;right:-25%;opacity:.34}
+  .silk {width:56%;top:-56%;right:-25%;opacity:.26}
   .hero p {font-size:16px}
   .actions {margin-top:21px;gap:8px}
   .actions .btn {width:100%;min-height:42px}

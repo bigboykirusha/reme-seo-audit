@@ -290,7 +290,7 @@ function renderPlan(scope) {
   const c=counts(plan.tasks);
   const late=plan.tasks.filter(isLate).length;
   const progress=c[3]/plan.tasks.length;
-  main.innerHTML=`${pageTitle('План на 90 дней','Нажмите название задачи, чтобы увидеть основание, действия и критерий приёмки. Сроки до согласования старта указаны в днях.')}
+  main.innerHTML=`${pageTitle('План на 90 дней','Откройте задачу, чтобы увидеть детали и критерий приёмки.')}
     <section class="plan-progress surface block"><div>
       <div class="spread"><h3>Готово ${c[3]} из ${plan.tasks.length}</h3><strong>${percent(progress,0)}</strong></div>
       <progress value="${c[3]}" max="${plan.tasks.length}" aria-label="Прогресс плана"></progress>
@@ -298,7 +298,7 @@ function renderPlan(scope) {
     </div>
     <div class="start-date"><label for="start">Дата старта</label><input id="start" type="date" min="2000-01-01" max="2100-09-30" value="${plan.start}"></div>
     <button type="button" class="btn primary" data-action="add">${icon('plus')}Новая задача</button></section>
-    <div class="local-note">${icon('info')}<span>Изменения сохраняются только в вашем браузере. Для переноса скачайте копию JSON. Excel и публичные таблицы сохраняют исходные данные.</span></div>
+    <div class="local-note">${icon('info')}<span>Статусы хранятся в этом браузере. Для переноса скачайте копию JSON.</span></div>
     <div class="toolbar">
       ${searchBox('task-q','Найти задачу или исполнителя',filters.q)}
       <select id="task-priority" aria-label="Приоритет">${options([['','Все приоритеты'],...priorities.map((p,n)=>[p,p+' · '+priorityNames[n]])],filters.priority)}</select>
