@@ -7,7 +7,8 @@ const phaseOf = day => endDays.findIndex(end=>end>=day);
 const filters={priority:'',status:'',phase:'',q:'',view:'list'};
 function originalPlan() {
   return {start:'',log:[],tasks:planRows.map(r=>({
-    id:r[0].toLowerCase(), name:r[2], who:r[5], note:'', priority:r[1], status:0, done:'', due:'',
+    id:r[0].toLowerCase(), name:r[2], who:r[5], note:'', priority:r[1],
+    status:Math.max(0,statusNames.indexOf(r[3])), done:'', due:'',
     stage:phaseOf(Number(r[4].split('–')[1]))
   }))};
 }
