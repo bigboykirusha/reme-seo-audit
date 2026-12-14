@@ -1,6 +1,6 @@
 'use strict';
 
-const views={overview:'Обзор',audit:'Аудит',plan:'План на 90 дней',data:'Данные',flow:'Доступы'};
+const views={overview:'Обзор',audit:'Аудит',plan:'План на 90 дней',data:'Данные',flow:'Клинике'};
 function navigate() {
   const [path,params='']=location.hash.slice(1).split('?');
   const [root,sub='']=path.split('/');
