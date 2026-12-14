@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b4139">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Re’Me — SEO-аудит и план на 90 дней</title>
+  <meta name="description" content="Аудит сайта reme-clinic.ru и публичных карточек клиники от 14 декабря 2026 года. Индексация, трафик, цены и план работ.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%230b4139'/%3E%3Ctext x='11' y='36' font-size='35' font-family='Georgia' fill='%23d6f5dc'%3ER%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#main" class="skip">К содержанию</a>
+  <header class="site-head">
+    <div class="wrap topbar">
+      <a class="logo" href="#overview" aria-label="Re’Me, обзор">Re<span>’</span>Me</a>
+      <nav aria-label="Разделы отчёта">
+        <a href="#overview">Обзор</a>
+        <a href="#audit">Аудит</a>
+        <a href="#plan" aria-label="План на 90 дней">План<span class="wide"> на 90 дней</span></a>
+        <a href="#data">Данные</a>
+        <a href="#flow">Доступы</a>
+      </nav>
+      <div class="utilities">
+        <button type="button" data-action="print" class="square" aria-label="Печатать или сохранить в PDF" title="Печатать или сохранить в PDF"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8V3h12v5M6 17H3V8h18v9h-3M6 13h12v8H6zM17 10.5h1"/></svg></button>
+        <a class="btn primary excel" download href="ReMe-Audit-2026-12-14.xlsx"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Скачать Excel</a>
+      </div>
+    </div>
+  </header>
+  <div class="wrap" id="warning" role="status"></div>
+  <main id="main" class="wrap" tabindex="-1">
+    <p>Загружаем отчёт Re’Me за 14 декабря 2026 года…</p>
+    <noscript>Для интерактивных таблиц включите JavaScript. Полный отчёт также доступен по кнопке «Скачать Excel».</noscript>
+  </main>
+  <footer class="wrap">
+    <div><strong>Re’Me</strong> <span>Москва, м. ЦСКА</span></div>
+    <a href="#data/sources">Методика и источники</a>
+    <span>Данные на 14.12.2026</span>
+  </footer>
+  <dialog id="editor" aria-labelledby="dialog-title"></dialog>
+  <div role="status" id="toast"></div>
+  <div id="printout"></div>
+  <script src="data.js"></script>
+  <script src="validation.js"></script>
+  <script src="core.js"></script>
+  <script src="report.js"></script>
+  <script src="plan.js"></script>
+  <script src="tables.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
