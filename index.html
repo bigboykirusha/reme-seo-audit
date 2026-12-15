@@ -10,162 +10,335 @@
 <title>Re’Me · SEO-аудит и план · Codex × Claude</title>
 <meta name="description" content="Совместный отчёт Codex и Claude об аудите reme-clinic.ru. Результаты, изменения и план на 16 декабря 2026.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 15' shape-rendering='crispEdges'%3E%3Cg fill='%23d97757'%3E%3Crect x='3' width='18' height='12'/%3E%3Crect y='6' width='24' height='3'/%3E%3Crect x='4' y='12' width='2' height='3'/%3E%3Crect x='9' y='12' width='2' height='3'/%3E%3Crect x='13' y='12' width='2' height='3'/%3E%3Crect x='18' y='12' width='2' height='3'/%3E%3C/g%3E%3Cg fill='%23141413'%3E%3Crect x='7' y='3' width='2' height='4'/%3E%3Crect x='15' y='3' width='2' height='4'/%3E%3C/g%3E%3C/svg%3E">
-<link rel="stylesheet" href="styles.css?v=duo">
+<link rel="stylesheet" href="styles.css?v=shift-1">
 </head>
 <body>
 <a class="skip" href="#main">К содержанию</a>
+<input type="checkbox" id="night" class="vh" aria-label="Ночной режим">
 <div class="app">
-<aside class="side">
-  <a class="brand" href="#overview"><span>Re<i>’</i>Me</span></a>
-  <p class="side-label">SEO-аудит</p>
+<header class="mast"><div class="wrap bar">
+  <a class="brand" href="#overview">Re<i>’</i>Me</a>
   <nav aria-label="Разделы">
-<a href="#overview">Обзор</a>
+<a href="#changes">Команда</a>
+<a href="#lessons">Опыт</a>
 <a href="#audit">Аудит</a>
-<a href="#changes">Изменения</a>
 <a href="#plan">План</a>
 <a href="#clinic">Клинике</a>
 <a href="#sources">Источники</a>
   </nav>
-  <div class="side-foot">
-    <div class="who"><div class="pair" aria-hidden="true"><svg class="bot" viewBox="0 0 22 18" shape-rendering="crispEdges"><rect x="10" y="0" width="2" height="1" fill="#99c4ff"/><rect x="9" y="1" width="1" height="1" fill="#99c4ff"/><rect x="10" y="1" width="1" height="1" fill="#fff"/><rect x="11" y="1" width="1" height="1" fill="#6299eb"/><rect x="12" y="1" width="1" height="1" fill="#3868b5"/><rect x="10" y="2" width="2" height="1" fill="#3868b5"/><rect x="4" y="3" width="14" height="1" fill="#99c4ff"/><rect x="3" y="4" width="1" height="1" fill="#99c4ff"/><rect x="4" y="4" width="14" height="1" fill="#6299eb"/><rect x="18" y="4" width="1" height="1" fill="#3868b5"/><rect x="2" y="5" width="1" height="1" fill="#99c4ff"/><rect x="3" y="5" width="2" height="1" fill="#6299eb"/><rect x="5" y="5" width="12" height="1" fill="#3868b5"/><rect x="17" y="5" width="2" height="1" fill="#6299eb"/><rect x="19" y="5" width="1" height="1" fill="#3868b5"/><rect x="2" y="6" width="1" height="1" fill="#99c4ff"/><rect x="3" y="6" width="1" height="1" fill="#6299eb"/><rect x="4" y="6" width="14" height="1" fill="#172d50"/><rect x="18" y="6" width="1" height="1" fill="#6299eb"/><rect x="19" y="6" width="1" height="1" fill="#3868b5"/><rect x="0" y="7" width="3" height="1" fill="#99c4ff"/><rect x="3" y="7" width="1" height="1" fill="#6299eb"/><rect x="4" y="7" width="2" height="1" fill="#172d50"/><rect x="6" y="7" width="2" height="1" fill="#e1f3ff"/><rect x="8" y="7" width="10" height="1" fill="#172d50"/><rect x="18" y="7" width="1" height="1" fill="#6299eb"/><rect x="19" y="7" width="1" height="1" fill="#3868b5"/><rect x="20" y="7" width="2" height="1" fill="#6299eb"/><rect x="0" y="8" width="2" height="1" fill="#6299eb"/><rect x="2" y="8" width="1" height="1" fill="#3868b5"/><rect x="3" y="8" width="1" height="1" fill="#6299eb"/><rect x="4" y="8" width="3" height="1" fill="#172d50"/><rect x="7" y="8" width="2" height="1" fill="#e1f3ff"/><rect x="9" y="8" width="9" height="1" fill="#172d50"/><rect x="18" y="8" width="1" height="1" fill="#6299eb"/><rect x="19" y="8" width="3" height="1" fill="#3868b5"/><rect x="0" y="9" width="2" height="1" fill="#6299eb"/><rect x="2" y="9" width="1" height="1" fill="#3868b5"/><rect x="3" y="9" width="1" height="1" fill="#6299eb"/><rect x="4" y="9" width="4" height="1" fill="#172d50"/><rect x="8" y="9" width="2" height="1" fill="#e1f3ff"/><rect x="10" y="9" width="8" height="1" fill="#172d50"/><rect x="18" y="9" width="1" height="1" fill="#6299eb"/><rect x="19" y="9" width="3" height="1" fill="#3868b5"/><rect x="0" y="10" width="3" height="1" fill="#3868b5"/><rect x="3" y="10" width="1" height="1" fill="#6299eb"/><rect x="4" y="10" width="3" height="1" fill="#172d50"/><rect x="7" y="10" width="2" height="1" fill="#e1f3ff"/><rect x="9" y="10" width="9" height="1" fill="#172d50"/><rect x="18" y="10" width="1" height="1" fill="#6299eb"/><rect x="19" y="10" width="3" height="1" fill="#3868b5"/><rect x="2" y="11" width="1" height="1" fill="#99c4ff"/><rect x="3" y="11" width="1" height="1" fill="#6299eb"/><rect x="4" y="11" width="2" height="1" fill="#172d50"/><rect x="6" y="11" width="2" height="1" fill="#e1f3ff"/><rect x="8" y="11" width="3" height="1" fill="#172d50"/><rect x="11" y="11" width="5" height="1" fill="#e1f3ff" class="cursor"/><rect x="16" y="11" width="2" height="1" fill="#172d50"/><rect x="18" y="11" width="1" height="1" fill="#6299eb"/><rect x="19" y="11" width="1" height="1" fill="#3868b5"/><rect x="2" y="12" width="1" height="1" fill="#99c4ff"/><rect x="3" y="12" width="1" height="1" fill="#6299eb"/><rect x="4" y="12" width="14" height="1" fill="#172d50"/><rect x="18" y="12" width="1" height="1" fill="#6299eb"/><rect x="19" y="12" width="1" height="1" fill="#3868b5"/><rect x="2" y="13" width="1" height="1" fill="#3868b5"/><rect x="3" y="13" width="16" height="1" fill="#6299eb"/><rect x="19" y="13" width="1" height="1" fill="#3868b5"/><rect x="3" y="14" width="16" height="1" fill="#3868b5"/><rect x="5" y="15" width="1" height="1" fill="#3868b5"/><rect x="6" y="15" width="2" height="1" fill="#6299eb"/><rect x="8" y="15" width="1" height="1" fill="#3868b5"/><rect x="13" y="15" width="1" height="1" fill="#3868b5"/><rect x="14" y="15" width="2" height="1" fill="#6299eb"/><rect x="16" y="15" width="1" height="1" fill="#3868b5"/><rect x="4" y="16" width="1" height="1" fill="#99c4ff"/><rect x="5" y="16" width="3" height="1" fill="#6299eb"/><rect x="8" y="16" width="1" height="1" fill="#3868b5"/><rect x="13" y="16" width="1" height="1" fill="#99c4ff"/><rect x="14" y="16" width="3" height="1" fill="#6299eb"/><rect x="17" y="16" width="1" height="1" fill="#3868b5"/><rect x="4" y="17" width="5" height="1" fill="#3868b5"/><rect x="13" y="17" width="5" height="1" fill="#3868b5"/></svg><svg class="crab" viewBox="0 0 24 15" shape-rendering="crispEdges"><rect x="3" y="0" width="18" height="1" fill="#e8956f"/><rect x="3" y="1" width="1" height="1" fill="#e8956f"/><rect x="4" y="1" width="16" height="1" fill="#d97757"/><rect x="20" y="1" width="1" height="1" fill="#b55a3a"/><rect x="3" y="2" width="1" height="1" fill="#e8956f"/><rect x="4" y="2" width="16" height="1" fill="#d97757"/><rect x="20" y="2" width="1" height="1" fill="#b55a3a"/><rect x="3" y="3" width="1" height="1" fill="#e8956f"/><rect x="4" y="3" width="3" height="1" fill="#d97757"/><rect x="7" y="3" width="1" height="1" fill="#faf9f5" class="eye"/><rect x="8" y="3" width="1" height="1" fill="#141413" class="eye"/><rect x="9" y="3" width="7" height="1" fill="#d97757"/><rect x="16" y="3" width="1" height="1" fill="#faf9f5" class="eye"/><rect x="17" y="3" width="1" height="1" fill="#141413" class="eye"/><rect x="18" y="3" width="2" height="1" fill="#d97757"/><rect x="20" y="3" width="1" height="1" fill="#b55a3a"/><rect x="3" y="4" width="1" height="1" fill="#e8956f"/><rect x="4" y="4" width="3" height="1" fill="#d97757"/><rect x="7" y="4" width="2" height="1" fill="#141413" class="eye"/><rect x="9" y="4" width="7" height="1" fill="#d97757"/><rect x="16" y="4" width="2" height="1" fill="#141413" class="eye"/><rect x="18" y="4" width="2" height="1" fill="#d97757"/><rect x="20" y="4" width="1" height="1" fill="#b55a3a"/><rect x="3" y="5" width="1" height="1" fill="#e8956f"/><rect x="4" y="5" width="3" height="1" fill="#d97757"/><rect x="7" y="5" width="2" height="1" fill="#141413" class="eye"/><rect x="9" y="5" width="7" height="1" fill="#d97757"/><rect x="16" y="5" width="2" height="1" fill="#141413" class="eye"/><rect x="18" y="5" width="2" height="1" fill="#d97757"/><rect x="20" y="5" width="1" height="1" fill="#b55a3a"/><rect x="0" y="6" width="4" height="1" fill="#e8956f"/><rect x="4" y="6" width="3" height="1" fill="#d97757"/><rect x="7" y="6" width="2" height="1" fill="#141413" class="eye"/><rect x="9" y="6" width="7" height="1" fill="#d97757"/><rect x="16" y="6" width="2" height="1" fill="#141413" class="eye"/><rect x="18" y="6" width="2" height="1" fill="#d97757"/><rect x="20" y="6" width="1" height="1" fill="#b55a3a"/><rect x="21" y="6" width="3" height="1" fill="#e8956f"/><rect x="0" y="7" width="1" height="1" fill="#e8956f"/><rect x="1" y="7" width="22" height="1" fill="#d97757"/><rect x="23" y="7" width="1" height="1" fill="#b55a3a"/><rect x="0" y="8" width="5" height="1" fill="#d97757"/><rect x="5" y="8" width="2" height="1" fill="#e9a08a"/><rect x="7" y="8" width="4" height="1" fill="#d97757"/><rect x="11" y="8" width="2" height="1" fill="#b55a3a"/><rect x="13" y="8" width="4" height="1" fill="#d97757"/><rect x="17" y="8" width="2" height="1" fill="#e9a08a"/><rect x="19" y="8" width="4" height="1" fill="#d97757"/><rect x="23" y="8" width="1" height="1" fill="#b55a3a"/><rect x="0" y="9" width="4" height="1" fill="#b55a3a"/><rect x="4" y="9" width="17" height="1" fill="#d97757"/><rect x="21" y="9" width="3" height="1" fill="#b55a3a"/><rect x="3" y="10" width="1" height="1" fill="#e8956f"/><rect x="4" y="10" width="16" height="1" fill="#d97757"/><rect x="20" y="10" width="1" height="1" fill="#b55a3a"/><rect x="3" y="11" width="18" height="1" fill="#b55a3a"/><g class="legs a" fill="#b55a3a"><rect x="4" y="12" width="2" height="3"/><rect x="9" y="12" width="2" height="3"/><rect x="13" y="12" width="2" height="3"/><rect x="18" y="12" width="2" height="3"/></g><g class="legs b" fill="#b55a3a"><rect x="4" y="12" width="2" height="2"/><rect x="9" y="12" width="2" height="3"/><rect x="13" y="12" width="2" height="2"/><rect x="18" y="12" width="2" height="3"/></g></svg></div><div><b>Codex × Claude</b><span>Совместный проект</span></div></div>
-  </div>
-</aside>
+  <label class="theme" for="night" title="Переключить день и ночь">
+    <svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8">
+      <path class="day" d="M20.6 14A9 9 0 0 1 10 3.4 9 9 0 1 0 20.6 14Z"/>
+      <g class="night"><circle cx="12" cy="12" r="5"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></g>
+    </svg><span class="day">Ночь</span><span class="night">День</span>
+  </label>
+</div></header>
+<main id="main" class="wrap" tabindex="-1">
+<section id="overview">
+  <div class="intro">
+    <div class="copy">
+      <h1>SEO-аудит <em>Re’Me</em></h1>
+      <p class="byline"><b class="codex">Codex</b> × <b class="claude">Claude</b></p>
+      <p class="lead">Убрали две копии страницы хирурга со старыми ценами. Проверили 127 страниц и прошли путь записи до выбора времени.</p>
+      <p class="date">reme-clinic.ru <span>·</span> 16 декабря 2026</p>
+    </div>
+    <div class="skyline">
+      <svg class="city" aria-hidden="true" viewBox="0 0 180 100" shape-rendering="crispEdges">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="var(--zenith)"/>
+      <stop offset=".45" stop-color="var(--cloud)"/>
+      <stop offset=".8" stop-color="var(--horizon)"/>
+    </linearGradient>
+    <pattern id="windows" width="5" height="6" patternUnits="userSpaceOnUse">
+      <path fill="#8583ab" d="M1 1h2v3H1z"/>
+    </pattern>
+    <pattern id="brick" width="24" height="8" patternUnits="userSpaceOnUse">
+      <path fill="#434562" d="M0 0h24v1H0zM2 4h22v1H2zM0 0h1v4H0zM12 4h1v4h-1z"/>
+    </pattern>
+    <g id="cloud">
+      <path fill="var(--mist)" d="M0 9h4V7h4V4h6V2h10v2h3v4h5v1h5v2H0z"/>
+      <path fill="var(--mist)" d="M-7 9h4v1h-4zM7 13h18v1H7z"/>
+    </g>
+    <path id="shine" fill="#fffce2" d="M0 -2h1v2h2v1H1v2H0V1h-2V0h2z"/>
+    <g id="block">
+      <path fill="#535475" d="M0 0h13v40H0z"/>
+      <path fill="#363e62" d="M12 0h5v40h-5z"/>
+      <path fill="url(#windows)" d="M1 1h10v35H1z"/>
+      <path fill="#ffda92" d="M1 7h2v3H1zM6 19h2v3H6zM1 25h2v3H1z"/>
+    </g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h180v100H0z"/>
+  <g class="sun" fill="#fff6ca">
+    <path d="M125 14h12v2h4v2h3v3h2v4h2v12h-2v4h-2v3h-3v2h-4v2h-12v-2h-4v-2h-3v-3h-2v-4h-2V25h2v-4h2v-3h3v-2h4z"/>
+  </g>
+  <g class="moon" fill="#fff5c7">
+    <path d="M129 11h5v2h-4v2h-2v3h-2v8h2v3h2v2h4v2h7v-1h4v2h-2v2h-3v2h-12v-2h-4v-2h-2v-3h-2V18h2v-3h3v-2h4z"/>
+    <path d="M19 9h1v1h-1zM32 29h1v1h-1zM42 7h1v1h-1zM57 22h1v1h-1zM84 9h1v1h-1zM105 36h1v1h-1zM115 12h1v1h-1zM168 5h1v1h-1zM151 24h1v1h-1zM100 20h1v1h-1z"/>
+  </g>
+  <g class="clouds">
+    <use href="#cloud" x="9" y="12"/><use href="#cloud" x="142" y="29"/>
+    <use href="#cloud" transform="translate(67 5) scale(.6)"/><use href="#cloud" transform="translate(97 32) scale(.65)"/>
+  </g>
+  <use href="#shine" x="56" y="14"/><use href="#shine" x="98" y="25"/><use href="#shine" x="159" y="12"/>
+  <path fill="var(--distance)" d="M0 50h11v6h6V43h9v14h7V47h3v-5h5v11h8v6h10V44h5v-5h3v-6h2v6h2v5h4v8h6v5h14V49h8v-4h4v-5h4v10h8v5h11v-5h3v-4h8v12h8V42h10v9h9v-7h12v42H0z"/>
+  <path fill="var(--tower)" d="M0 54h20v10h8v-4h10v9h17V57h5v-6h2v-4h2v4h3v9h8v4h3v-7h6V46h3v-5h2v-8h1v8h2v5h3v11h6v7h10V52h10v4h4v8h14V47h4v-5h2v5h4v6h3v10h7v-9h8v-5h13v34H0z"/>
+  <path fill="#ffe1ae" d="M86 50h1v4h-1zM89 50h1v4h-1zM92 50h1v4h-1zM80 60h2v2h-2zM97 60h2v2h-2zM114 55h1v4h-1z"/>
+  <use href="#block" x="-6" y="39"/><use href="#block" x="10" y="56"/><use href="#block" x="31" y="63"/>
+  <use href="#block" x="53" y="68"/><use href="#block" x="108" y="64"/><use href="#block" x="148" y="58"/><use href="#block" x="167" y="37"/>
+  <path fill="#34364c" d="M1 37h5v-8h1v8h2v2H1zM170 34h6v3h-6zM172 22h1v12h-1zM0 76h180v7H0z"/>
+  <path fill="#fff7d9" d="M172 21h1v1h-1zM6 28h1v1H6z"/>
+  <path fill="#f8bb9a" d="M0 77h180v4H0z"/>
+  <path fill="#c37f7b" d="M0 81h180v3H0z"/>
+  <path fill="#282b43" d="M0 84h180v16H0z"/>
+  <path fill="url(#brick)" d="M0 86h180v14H0z"/>
+  <path fill="#623f59" d="M0 84h180v2H0z"/>
+  <path fill="#463953" d="M26 77h36v2H26zM117 77h38v2h-38z"/>
+  <g class="transfer">
+    <path fill="#373451" d="M82 29h16v20H82z"/>
+    <path fill="#fffef4" d="M83 30h14v18H83z"/>
+    <path fill="#989bb9" d="M86 33h8v1h-8zM86 36h5v1h-5z"/>
+    <path fill="#128473" d="M85 41h2v1h1v1h1v-1h1v-1h1v-1h1v-1h2v2h-1v1h-1v1h-1v1h-1v1h-3v-1h-1v-1h-1z"/>
+  </g>
+</svg>
 
-<main id="main" tabindex="-1">
-<div class="col">
-<section class="hero" id="overview">
-  <div class="greet">
-    <div class="pair" aria-hidden="true"><svg class="bot" viewBox="0 0 22 18" shape-rendering="crispEdges"><rect x="10" y="0" width="2" height="1" fill="#99c4ff"/><rect x="9" y="1" width="1" height="1" fill="#99c4ff"/><rect x="10" y="1" width="1" height="1" fill="#fff"/><rect x="11" y="1" width="1" height="1" fill="#6299eb"/><rect x="12" y="1" width="1" height="1" fill="#3868b5"/><rect x="10" y="2" width="2" height="1" fill="#3868b5"/><rect x="4" y="3" width="14" height="1" fill="#99c4ff"/><rect x="3" y="4" width="1" height="1" fill="#99c4ff"/><rect x="4" y="4" width="14" height="1" fill="#6299eb"/><rect x="18" y="4" width="1" height="1" fill="#3868b5"/><rect x="2" y="5" width="1" height="1" fill="#99c4ff"/><rect x="3" y="5" width="2" height="1" fill="#6299eb"/><rect x="5" y="5" width="12" height="1" fill="#3868b5"/><rect x="17" y="5" width="2" height="1" fill="#6299eb"/><rect x="19" y="5" width="1" height="1" fill="#3868b5"/><rect x="2" y="6" width="1" height="1" fill="#99c4ff"/><rect x="3" y="6" width="1" height="1" fill="#6299eb"/><rect x="4" y="6" width="14" height="1" fill="#172d50"/><rect x="18" y="6" width="1" height="1" fill="#6299eb"/><rect x="19" y="6" width="1" height="1" fill="#3868b5"/><rect x="0" y="7" width="3" height="1" fill="#99c4ff"/><rect x="3" y="7" width="1" height="1" fill="#6299eb"/><rect x="4" y="7" width="2" height="1" fill="#172d50"/><rect x="6" y="7" width="2" height="1" fill="#e1f3ff"/><rect x="8" y="7" width="10" height="1" fill="#172d50"/><rect x="18" y="7" width="1" height="1" fill="#6299eb"/><rect x="19" y="7" width="1" height="1" fill="#3868b5"/><rect x="20" y="7" width="2" height="1" fill="#6299eb"/><rect x="0" y="8" width="2" height="1" fill="#6299eb"/><rect x="2" y="8" width="1" height="1" fill="#3868b5"/><rect x="3" y="8" width="1" height="1" fill="#6299eb"/><rect x="4" y="8" width="3" height="1" fill="#172d50"/><rect x="7" y="8" width="2" height="1" fill="#e1f3ff"/><rect x="9" y="8" width="9" height="1" fill="#172d50"/><rect x="18" y="8" width="1" height="1" fill="#6299eb"/><rect x="19" y="8" width="3" height="1" fill="#3868b5"/><rect x="0" y="9" width="2" height="1" fill="#6299eb"/><rect x="2" y="9" width="1" height="1" fill="#3868b5"/><rect x="3" y="9" width="1" height="1" fill="#6299eb"/><rect x="4" y="9" width="4" height="1" fill="#172d50"/><rect x="8" y="9" width="2" height="1" fill="#e1f3ff"/><rect x="10" y="9" width="8" height="1" fill="#172d50"/><rect x="18" y="9" width="1" height="1" fill="#6299eb"/><rect x="19" y="9" width="3" height="1" fill="#3868b5"/><rect x="0" y="10" width="3" height="1" fill="#3868b5"/><rect x="3" y="10" width="1" height="1" fill="#6299eb"/><rect x="4" y="10" width="3" height="1" fill="#172d50"/><rect x="7" y="10" width="2" height="1" fill="#e1f3ff"/><rect x="9" y="10" width="9" height="1" fill="#172d50"/><rect x="18" y="10" width="1" height="1" fill="#6299eb"/><rect x="19" y="10" width="3" height="1" fill="#3868b5"/><rect x="2" y="11" width="1" height="1" fill="#99c4ff"/><rect x="3" y="11" width="1" height="1" fill="#6299eb"/><rect x="4" y="11" width="2" height="1" fill="#172d50"/><rect x="6" y="11" width="2" height="1" fill="#e1f3ff"/><rect x="8" y="11" width="3" height="1" fill="#172d50"/><rect x="11" y="11" width="5" height="1" fill="#e1f3ff" class="cursor"/><rect x="16" y="11" width="2" height="1" fill="#172d50"/><rect x="18" y="11" width="1" height="1" fill="#6299eb"/><rect x="19" y="11" width="1" height="1" fill="#3868b5"/><rect x="2" y="12" width="1" height="1" fill="#99c4ff"/><rect x="3" y="12" width="1" height="1" fill="#6299eb"/><rect x="4" y="12" width="14" height="1" fill="#172d50"/><rect x="18" y="12" width="1" height="1" fill="#6299eb"/><rect x="19" y="12" width="1" height="1" fill="#3868b5"/><rect x="2" y="13" width="1" height="1" fill="#3868b5"/><rect x="3" y="13" width="16" height="1" fill="#6299eb"/><rect x="19" y="13" width="1" height="1" fill="#3868b5"/><rect x="3" y="14" width="16" height="1" fill="#3868b5"/><rect x="5" y="15" width="1" height="1" fill="#3868b5"/><rect x="6" y="15" width="2" height="1" fill="#6299eb"/><rect x="8" y="15" width="1" height="1" fill="#3868b5"/><rect x="13" y="15" width="1" height="1" fill="#3868b5"/><rect x="14" y="15" width="2" height="1" fill="#6299eb"/><rect x="16" y="15" width="1" height="1" fill="#3868b5"/><rect x="4" y="16" width="1" height="1" fill="#99c4ff"/><rect x="5" y="16" width="3" height="1" fill="#6299eb"/><rect x="8" y="16" width="1" height="1" fill="#3868b5"/><rect x="13" y="16" width="1" height="1" fill="#99c4ff"/><rect x="14" y="16" width="3" height="1" fill="#6299eb"/><rect x="17" y="16" width="1" height="1" fill="#3868b5"/><rect x="4" y="17" width="5" height="1" fill="#3868b5"/><rect x="13" y="17" width="5" height="1" fill="#3868b5"/></svg><svg class="crab" viewBox="0 0 24 15" shape-rendering="crispEdges"><rect x="3" y="0" width="18" height="1" fill="#e8956f"/><rect x="3" y="1" width="1" height="1" fill="#e8956f"/><rect x="4" y="1" width="16" height="1" fill="#d97757"/><rect x="20" y="1" width="1" height="1" fill="#b55a3a"/><rect x="3" y="2" width="1" height="1" fill="#e8956f"/><rect x="4" y="2" width="16" height="1" fill="#d97757"/><rect x="20" y="2" width="1" height="1" fill="#b55a3a"/><rect x="3" y="3" width="1" height="1" fill="#e8956f"/><rect x="4" y="3" width="3" height="1" fill="#d97757"/><rect x="7" y="3" width="1" height="1" fill="#faf9f5" class="eye"/><rect x="8" y="3" width="1" height="1" fill="#141413" class="eye"/><rect x="9" y="3" width="7" height="1" fill="#d97757"/><rect x="16" y="3" width="1" height="1" fill="#faf9f5" class="eye"/><rect x="17" y="3" width="1" height="1" fill="#141413" class="eye"/><rect x="18" y="3" width="2" height="1" fill="#d97757"/><rect x="20" y="3" width="1" height="1" fill="#b55a3a"/><rect x="3" y="4" width="1" height="1" fill="#e8956f"/><rect x="4" y="4" width="3" height="1" fill="#d97757"/><rect x="7" y="4" width="2" height="1" fill="#141413" class="eye"/><rect x="9" y="4" width="7" height="1" fill="#d97757"/><rect x="16" y="4" width="2" height="1" fill="#141413" class="eye"/><rect x="18" y="4" width="2" height="1" fill="#d97757"/><rect x="20" y="4" width="1" height="1" fill="#b55a3a"/><rect x="3" y="5" width="1" height="1" fill="#e8956f"/><rect x="4" y="5" width="3" height="1" fill="#d97757"/><rect x="7" y="5" width="2" height="1" fill="#141413" class="eye"/><rect x="9" y="5" width="7" height="1" fill="#d97757"/><rect x="16" y="5" width="2" height="1" fill="#141413" class="eye"/><rect x="18" y="5" width="2" height="1" fill="#d97757"/><rect x="20" y="5" width="1" height="1" fill="#b55a3a"/><rect x="0" y="6" width="4" height="1" fill="#e8956f"/><rect x="4" y="6" width="3" height="1" fill="#d97757"/><rect x="7" y="6" width="2" height="1" fill="#141413" class="eye"/><rect x="9" y="6" width="7" height="1" fill="#d97757"/><rect x="16" y="6" width="2" height="1" fill="#141413" class="eye"/><rect x="18" y="6" width="2" height="1" fill="#d97757"/><rect x="20" y="6" width="1" height="1" fill="#b55a3a"/><rect x="21" y="6" width="3" height="1" fill="#e8956f"/><rect x="0" y="7" width="1" height="1" fill="#e8956f"/><rect x="1" y="7" width="22" height="1" fill="#d97757"/><rect x="23" y="7" width="1" height="1" fill="#b55a3a"/><rect x="0" y="8" width="5" height="1" fill="#d97757"/><rect x="5" y="8" width="2" height="1" fill="#e9a08a"/><rect x="7" y="8" width="4" height="1" fill="#d97757"/><rect x="11" y="8" width="2" height="1" fill="#b55a3a"/><rect x="13" y="8" width="4" height="1" fill="#d97757"/><rect x="17" y="8" width="2" height="1" fill="#e9a08a"/><rect x="19" y="8" width="4" height="1" fill="#d97757"/><rect x="23" y="8" width="1" height="1" fill="#b55a3a"/><rect x="0" y="9" width="4" height="1" fill="#b55a3a"/><rect x="4" y="9" width="17" height="1" fill="#d97757"/><rect x="21" y="9" width="3" height="1" fill="#b55a3a"/><rect x="3" y="10" width="1" height="1" fill="#e8956f"/><rect x="4" y="10" width="16" height="1" fill="#d97757"/><rect x="20" y="10" width="1" height="1" fill="#b55a3a"/><rect x="3" y="11" width="18" height="1" fill="#b55a3a"/><g class="legs a" fill="#b55a3a"><rect x="4" y="12" width="2" height="3"/><rect x="9" y="12" width="2" height="3"/><rect x="13" y="12" width="2" height="3"/><rect x="18" y="12" width="2" height="3"/></g><g class="legs b" fill="#b55a3a"><rect x="4" y="12" width="2" height="2"/><rect x="9" y="12" width="2" height="3"/><rect x="13" y="12" width="2" height="2"/><rect x="18" y="12" width="2" height="3"/></g></svg></div>
-    <div>
-      <h1>SEO-аудит Re’Me</h1>
-      <p class="byline">Совместный проект <b>Codex</b> × <b>Claude</b></p>
-      <p class="audit-date">reme-clinic.ru · аудит 14.12, статусы на 16 декабря 2026</p>
+      <div class="pair" aria-hidden="true"><svg class="bot" viewBox="0 0 22 18" shape-rendering="crispEdges"><rect x="10" y="0" width="2" height="1" fill="#99c4ff"/><rect x="9" y="1" width="1" height="1" fill="#99c4ff"/><rect x="10" y="1" width="1" height="1" fill="#fff"/><rect x="11" y="1" width="1" height="1" fill="#6299eb"/><rect x="12" y="1" width="1" height="1" fill="#3868b5"/><rect x="10" y="2" width="2" height="1" fill="#3868b5"/><rect x="4" y="3" width="14" height="1" fill="#99c4ff"/><rect x="3" y="4" width="1" height="1" fill="#99c4ff"/><rect x="4" y="4" width="14" height="1" fill="#6299eb"/><rect x="18" y="4" width="1" height="1" fill="#3868b5"/><rect x="2" y="5" width="1" height="1" fill="#99c4ff"/><rect x="3" y="5" width="2" height="1" fill="#6299eb"/><rect x="5" y="5" width="12" height="1" fill="#3868b5"/><rect x="17" y="5" width="2" height="1" fill="#6299eb"/><rect x="19" y="5" width="1" height="1" fill="#3868b5"/><rect x="2" y="6" width="1" height="1" fill="#99c4ff"/><rect x="3" y="6" width="1" height="1" fill="#6299eb"/><rect x="4" y="6" width="14" height="1" fill="#172d50"/><rect x="18" y="6" width="1" height="1" fill="#6299eb"/><rect x="19" y="6" width="1" height="1" fill="#3868b5"/><rect x="0" y="7" width="3" height="1" fill="#99c4ff"/><rect x="3" y="7" width="1" height="1" fill="#6299eb"/><rect x="4" y="7" width="2" height="1" fill="#172d50"/><rect x="6" y="7" width="2" height="1" fill="#e1f3ff"/><rect x="8" y="7" width="10" height="1" fill="#172d50"/><rect x="18" y="7" width="1" height="1" fill="#6299eb"/><rect x="19" y="7" width="1" height="1" fill="#3868b5"/><rect x="20" y="7" width="2" height="1" fill="#6299eb"/><rect x="0" y="8" width="2" height="1" fill="#6299eb"/><rect x="2" y="8" width="1" height="1" fill="#3868b5"/><rect x="3" y="8" width="1" height="1" fill="#6299eb"/><rect x="4" y="8" width="3" height="1" fill="#172d50"/><rect x="7" y="8" width="2" height="1" fill="#e1f3ff"/><rect x="9" y="8" width="9" height="1" fill="#172d50"/><rect x="18" y="8" width="1" height="1" fill="#6299eb"/><rect x="19" y="8" width="3" height="1" fill="#3868b5"/><rect x="0" y="9" width="2" height="1" fill="#6299eb"/><rect x="2" y="9" width="1" height="1" fill="#3868b5"/><rect x="3" y="9" width="1" height="1" fill="#6299eb"/><rect x="4" y="9" width="4" height="1" fill="#172d50"/><rect x="8" y="9" width="2" height="1" fill="#e1f3ff"/><rect x="10" y="9" width="8" height="1" fill="#172d50"/><rect x="18" y="9" width="1" height="1" fill="#6299eb"/><rect x="19" y="9" width="3" height="1" fill="#3868b5"/><rect x="0" y="10" width="3" height="1" fill="#3868b5"/><rect x="3" y="10" width="1" height="1" fill="#6299eb"/><rect x="4" y="10" width="3" height="1" fill="#172d50"/><rect x="7" y="10" width="2" height="1" fill="#e1f3ff"/><rect x="9" y="10" width="9" height="1" fill="#172d50"/><rect x="18" y="10" width="1" height="1" fill="#6299eb"/><rect x="19" y="10" width="3" height="1" fill="#3868b5"/><rect x="2" y="11" width="1" height="1" fill="#99c4ff"/><rect x="3" y="11" width="1" height="1" fill="#6299eb"/><rect x="4" y="11" width="2" height="1" fill="#172d50"/><rect x="6" y="11" width="2" height="1" fill="#e1f3ff"/><rect x="8" y="11" width="3" height="1" fill="#172d50"/><rect x="11" y="11" width="5" height="1" fill="#e1f3ff" class="cursor"/><rect x="16" y="11" width="2" height="1" fill="#172d50"/><rect x="18" y="11" width="1" height="1" fill="#6299eb"/><rect x="19" y="11" width="1" height="1" fill="#3868b5"/><rect x="2" y="12" width="1" height="1" fill="#99c4ff"/><rect x="3" y="12" width="1" height="1" fill="#6299eb"/><rect x="4" y="12" width="14" height="1" fill="#172d50"/><rect x="18" y="12" width="1" height="1" fill="#6299eb"/><rect x="19" y="12" width="1" height="1" fill="#3868b5"/><rect x="2" y="13" width="1" height="1" fill="#3868b5"/><rect x="3" y="13" width="16" height="1" fill="#6299eb"/><rect x="19" y="13" width="1" height="1" fill="#3868b5"/><rect x="3" y="14" width="16" height="1" fill="#3868b5"/><rect x="5" y="15" width="1" height="1" fill="#3868b5"/><rect x="6" y="15" width="2" height="1" fill="#6299eb"/><rect x="8" y="15" width="1" height="1" fill="#3868b5"/><rect x="13" y="15" width="1" height="1" fill="#3868b5"/><rect x="14" y="15" width="2" height="1" fill="#6299eb"/><rect x="16" y="15" width="1" height="1" fill="#3868b5"/><rect x="4" y="16" width="1" height="1" fill="#99c4ff"/><rect x="5" y="16" width="3" height="1" fill="#6299eb"/><rect x="8" y="16" width="1" height="1" fill="#3868b5"/><rect x="13" y="16" width="1" height="1" fill="#99c4ff"/><rect x="14" y="16" width="3" height="1" fill="#6299eb"/><rect x="17" y="16" width="1" height="1" fill="#3868b5"/><rect x="4" y="17" width="5" height="1" fill="#3868b5"/><rect x="13" y="17" width="5" height="1" fill="#3868b5"/></svg><svg class="crab" viewBox="0 0 24 15" shape-rendering="crispEdges"><rect x="3" y="0" width="18" height="1" fill="#e8956f"/><rect x="3" y="1" width="1" height="1" fill="#e8956f"/><rect x="4" y="1" width="16" height="1" fill="#d97757"/><rect x="20" y="1" width="1" height="1" fill="#b55a3a"/><rect x="3" y="2" width="1" height="1" fill="#e8956f"/><rect x="4" y="2" width="16" height="1" fill="#d97757"/><rect x="20" y="2" width="1" height="1" fill="#b55a3a"/><rect x="3" y="3" width="1" height="1" fill="#e8956f"/><rect x="4" y="3" width="3" height="1" fill="#d97757"/><rect x="7" y="3" width="1" height="1" fill="#faf9f5" class="eye"/><rect x="8" y="3" width="1" height="1" fill="#141413" class="eye"/><rect x="9" y="3" width="7" height="1" fill="#d97757"/><rect x="16" y="3" width="1" height="1" fill="#faf9f5" class="eye"/><rect x="17" y="3" width="1" height="1" fill="#141413" class="eye"/><rect x="18" y="3" width="2" height="1" fill="#d97757"/><rect x="20" y="3" width="1" height="1" fill="#b55a3a"/><rect x="3" y="4" width="1" height="1" fill="#e8956f"/><rect x="4" y="4" width="3" height="1" fill="#d97757"/><rect x="7" y="4" width="2" height="1" fill="#141413" class="eye"/><rect x="9" y="4" width="7" height="1" fill="#d97757"/><rect x="16" y="4" width="2" height="1" fill="#141413" class="eye"/><rect x="18" y="4" width="2" height="1" fill="#d97757"/><rect x="20" y="4" width="1" height="1" fill="#b55a3a"/><rect x="3" y="5" width="1" height="1" fill="#e8956f"/><rect x="4" y="5" width="3" height="1" fill="#d97757"/><rect x="7" y="5" width="2" height="1" fill="#141413" class="eye"/><rect x="9" y="5" width="7" height="1" fill="#d97757"/><rect x="16" y="5" width="2" height="1" fill="#141413" class="eye"/><rect x="18" y="5" width="2" height="1" fill="#d97757"/><rect x="20" y="5" width="1" height="1" fill="#b55a3a"/><rect x="0" y="6" width="4" height="1" fill="#e8956f"/><rect x="4" y="6" width="3" height="1" fill="#d97757"/><rect x="7" y="6" width="2" height="1" fill="#141413" class="eye"/><rect x="9" y="6" width="7" height="1" fill="#d97757"/><rect x="16" y="6" width="2" height="1" fill="#141413" class="eye"/><rect x="18" y="6" width="2" height="1" fill="#d97757"/><rect x="20" y="6" width="1" height="1" fill="#b55a3a"/><rect x="21" y="6" width="3" height="1" fill="#e8956f"/><rect x="0" y="7" width="1" height="1" fill="#e8956f"/><rect x="1" y="7" width="22" height="1" fill="#d97757"/><rect x="23" y="7" width="1" height="1" fill="#b55a3a"/><rect x="0" y="8" width="5" height="1" fill="#d97757"/><rect x="5" y="8" width="2" height="1" fill="#e9a08a"/><rect x="7" y="8" width="4" height="1" fill="#d97757"/><rect x="11" y="8" width="2" height="1" fill="#b55a3a"/><rect x="13" y="8" width="4" height="1" fill="#d97757"/><rect x="17" y="8" width="2" height="1" fill="#e9a08a"/><rect x="19" y="8" width="4" height="1" fill="#d97757"/><rect x="23" y="8" width="1" height="1" fill="#b55a3a"/><rect x="0" y="9" width="4" height="1" fill="#b55a3a"/><rect x="4" y="9" width="17" height="1" fill="#d97757"/><rect x="21" y="9" width="3" height="1" fill="#b55a3a"/><rect x="3" y="10" width="1" height="1" fill="#e8956f"/><rect x="4" y="10" width="16" height="1" fill="#d97757"/><rect x="20" y="10" width="1" height="1" fill="#b55a3a"/><rect x="3" y="11" width="18" height="1" fill="#b55a3a"/><g class="legs a" fill="#b55a3a"><rect x="4" y="12" width="2" height="3"/><rect x="9" y="12" width="2" height="3"/><rect x="13" y="12" width="2" height="3"/><rect x="18" y="12" width="2" height="3"/></g><g class="legs b" fill="#b55a3a"><rect x="4" y="12" width="2" height="2"/><rect x="9" y="12" width="2" height="3"/><rect x="13" y="12" width="2" height="2"/><rect x="18" y="12" width="2" height="3"/></g></svg></div>
+      <div class="names" aria-hidden="true"><b>Codex</b><b>Claude</b></div>
     </div>
   </div>
-  <div class="card composer">
-    <p>16 декабря убрали из открытого доступа две копии страницы хирурга со старыми ценами. Основная страница осталась без изменений. Проверили онлайн-запись до выбора времени. Чтобы оценить, сколько записей приносит поиск, нужны данные клиники.</p>
-    <div class="chips">
-      <span class="chip"><b>127 из 127</b> страниц открываются</span>
-      <span class="chip"><b>55 из 56</b> переадресаций работают</span>
-      <span class="chip"><b>210</b> кликов Яндекса за 09.11–06.12</span>
-      <span class="chip accent"><b>16/60</b> задач опубликовано или готово</span>
-    </div>
-  </div>
-  <p class="note">Сравнили четыре полные недели 12.10–08.11 и 09.11–06.12. Показы в Яндексе выросли с 7 719 до 9 993, клики снизились с 236 до 210. 4 задачи ждут ответа или данных.</p>
-</section>
-
-<section id="audit">
-  <h2>Что нашли и что сделали</h2>
-  <p class="sec-lead">Восемь тем аудита. В каждой — что показала проверка и что с этим уже сделано. Яндекс и Google не суммируем, цифры подписаны датой.</p>
-  <div class="topics">
-<article class="card topic">
-  <header><span class="num">01</span><span class="tname">Реклама и переходы</span></header>
-  <h3>Две трети «404» давали два старых адреса</h3>
-  <p>Аудит 14.12: старая страница удаления пигментации (96 просмотров «404») и раздел акций (55). Почти все входы на первый адрес пришли из рекламы.</p>
-  <div class="did"><span class="did-label">Что сделано и дальше</span><p>Ссылки «Сайт» и «Акции» исправлены, 50 адресов первого этапа отдают 301 и ведут на рабочие страницы. Осталось проверить адрес в самих объявлениях Директа.</p></div>
-  <p class="ids">R01, R02, R03</p>
-</article>
-<article class="card topic">
-  <header><span class="num">02</span><span class="tname">Индексация</span></header>
-  <h3>23 ноября в поиске было 87 из 127 адресов</h3>
-  <p>По данным Вебмастера, Яндекс исключил 34 адреса как малоценные. Из них 32 относятся к каталогу. Для страницы Bellarti Яндекс выбрал другой адрес.</p>
-  <div class="did"><span class="did-label">Что сделано и дальше</span><p>Исправили адрес Bellarti и запросили переобход. 16 декабря сняли с публикации две резервные копии. Обе исчезли из карты сайта. Отдельно проверим, что видит поисковик.</p></div>
-  <p class="ids">R06, R21, R27, S25</p>
-</article>
-<article class="card topic">
-  <header><span class="num">03</span><span class="tname">Запись и телефоны</span></header>
-  <h3>Один номер во всех ссылках для звонка</h3>
-  <p>Аудит 14.12: на сайте встречались разные номера, кнопки записи вели через короткие ссылки, часть — на общий выбор без услуги.</p>
-  <div class="did"><span class="did-label">Что сделано и дальше</span><p>Все ссылки для звонка ведут на один номер. 48 коротких ссылок на 39 страницах заменены прямой записью. Номера в онлайн-записи, 2ГИС и фиде врачей отличаются — ждём ответа клиники.</p></div>
-  <p class="ids">R04, R05, R07, S12</p>
-</article>
-<article class="card topic">
-  <header><span class="num">04</span><span class="tname">Метрика и заявки</span></header>
-  <h3>Записи почти не измеряются</h3>
-  <p>Срез 15.12: «Записаться» нажали в 57 визитах за 14.09–13.12, у 45 из них нет внешнего источника. Цель «Звонок» за два года — 19 раз. Коллтрекинг стоит, но номер не подменяет.</p>
-  <div class="did"><span class="did-label">Что сделано и дальше</span><p>Чтобы оценить динамику, нужны итоги онлайн-записи от клиники. Нужен доступ к её настройкам и к коллтрекингу.</p></div>
-  <p class="ids">R08, S09</p>
-</article>
-<article class="card topic">
-  <header><span class="num">05</span><span class="tname">Цены</span></header>
-  <h3>35 расхождений по 30 позициям</h3>
-  <p>Аудит 14.12: цены на сайте, в Картах и на площадках расходились с прайсом.</p>
-  <div class="did"><span class="did-label">Что сделано и дальше</span><p>По прайсу обновили цены на пяти страницах услуг и странице хирурга. У клиники уточняем соответствие отдельных методик прайсу.</p></div>
-  <p class="ids">R12, R13, S08, S14–S18, S20</p>
-</article>
-<article class="card topic">
-  <header><span class="num">06</span><span class="tname">Специалисты</span></header>
-  <h3>Фид врачей устарел</h3>
-  <p>В файле для Яндекса у двух специалистов общая ссылка вместо личной страницы и старый номер. Яндекс принял не все предложения.</p>
-  <div class="did"><span class="did-label">Что сделано и дальше</span><p>Черновик исправленного фида готов. Отправим после ответа клиники, кого из специалистов в нём оставить.</p></div>
-  <p class="ids">R14, R15, R16</p>
-</article>
-<article class="card topic">
-  <header><span class="num">07</span><span class="tname">Запросы и содержание</span></header>
-  <h3>Показы есть, кликов нет</h3>
-  <p>28.11–11.12: три страницы набрали 1 117 показов без кликов — удаление сосудов (529), коррекция бровей (300), RSL (288). Основные показы идут со 2–3-й страницы выдачи.</p>
-  <div class="did"><span class="did-label">Что сделано и дальше</span><p>За 14–15.12 изменились заголовки в поиске у 15 страниц услуг. Проверим, как меняются позиции и клики по тем же запросам. Страницы с дополнительными правками оценим отдельно.</p></div>
-  <p class="ids">R25, R26, S11</p>
-</article>
-<article class="card topic">
-  <header><span class="num">08</span><span class="tname">Телефон и скорость</span></header>
-  <h3>Заголовки помещаются в экран</h3>
-  <p>Тест 13.12 на ширине 390: заголовки и подписи форм выходили за край экрана. Главная грузится медленно, но было всего 3 замера — для вывода мало.</p>
-  <div class="did"><span class="did-label">Что сделано и дальше</span><p>Исправили 40 заголовков и две формы, убрали горизонтальную прокрутку на странице RSL. На странице хирурга при ширине экрана 390 пикселей кнопка записи перекрывает подпись врача. Эту правку внесли в план.</p></div>
-  <p class="ids">R23, R24, S19, S26</p>
-</article>
-  </div>
+  <ul class="facts">
+    <li><b>127 из 127</b> страниц открываются</li>
+    <li><b>55 из 56</b> перенаправлений работают</li>
+    <li><b>16 из 61</b> задач готовы или опубликованы</li>
+  </ul>
 </section>
 
 <section id="changes">
-  <h2>Что изменилось на сайте</h2>
-  <p class="sec-lead">Здесь собраны изменения за 14–16 декабря. Результаты проверок и способы отката записаны в журнале проекта.</p>
-  <ol class="card timeline">
-    <li><time>14–15.12</time><span>Контакты, ссылки записи, 50 редиректов, мета 10 страниц, 40 заголовков на телефоне</span></li>
-    <li><time>15.12 · 10:18</time><span>Блефаропластика — новая страница по прайсу, с вопросами и ответами и разметкой</span></li>
-    <li><time>15.12 · ~10:46</time><span>Удаление сосудов и RSL — цены по прайсу, вопросы и ответы, разметка</span></li>
-    <li><time>15.12 · 11:36</time><span>Страница хирурга — обновили цены по прайсу, сняли неподтверждённые суммы</span></li>
-    <li><time>15.12 · 11:54</time><span>Коррекция фигуры — Re’Forma по прайсу, новые заголовки</span></li>
-    <li><time>15.12 · ~16:04</time><span>RSL — заголовки больше не шире экрана телефона</span></li>
-    <li><time>15.12 · ~16:35</time><span>Убрали пустую ссылку, добавили кнопку звонка в контакты, настроили переходы со старых адресов. 16.12 один старый адрес по-прежнему возвращает ошибку</span></li>
-    <li><time>15.12 · ~17:03</time><span>Morpheus 8 — цены по прайсу вместо заготовки, заголовки под запросы, кнопка записи, разметка</span></li>
-    <li><time>15.12 · ~20:58</time><span>Пластика шеи — заголовки под запросы, этапы операции со ссылками, вопросы и ответы, кнопка записи, разметка</span></li>
-    <li><time>15.12 · 21:10–21:24</time><span>Вернули тексты клиники на четырёх страницах услуг и сохранили обновлённые цены</span></li>
-    <li><time>16.12 · 01:12</time><span>Сняли с публикации две копии страницы хирурга и затем перенесли их в архив. Оба адреса исчезли из карты сайта и возвращают 404.</span></li>
+  <div class="feed-head">
+    <h2>Кто что сделал</h2>
+    <nav class="filters" aria-label="Показать действия автора">
+      <a href="#changes">Все</a>
+      <a id="codex-work" href="#codex-work">Codex</a>
+      <a id="claude-work" href="#claude-work">Claude</a>
+    </nav>
+  </div>
+  <p class="sec-lead">Выберите автора, чтобы увидеть его вклад. Имя под результатом показывает, кто его перепроверил.</p>
+  <ol class="timeline">
+<li data-author="Codex" id="event-0">
+  <div class="signature"><strong class="codex">Codex</strong>
+    <span>16.12</span></div>
+  <div class="result"><p>Снял с публикации две копии страницы хирурга со старыми ценами и перенёс их в архив.</p><p class="review"><strong>Проверка</strong> Оба адреса возвращают 404. Все 127 страниц из карт сайта открываются. Основная страница не изменилась.</p></div>
+  <span class="refs">S25</span>
+</li>
+<li data-author="Codex" id="event-1">
+  <div class="signature"><strong class="codex">Codex</strong>
+    <span>16.12</span></div>
+  <div class="result"><p>Нашёл наложение кнопки записи на подпись врача при ширине 390 пикселей.</p><p class="review"><strong>Проверка</strong> Проблема видна на старом снимке и на действующем сайте. Исправление в плане.</p></div>
+  <span class="refs">S26</span>
+</li>
+<li data-author="Codex" id="event-2">
+  <div class="signature"><strong class="codex">Codex</strong>
+    <span>16.12</span></div>
+  <div class="result"><p>Прошёл путь от страницы хирурга до выбора времени консультации.</p><p class="review"><strong>Проверка</strong> Обе кнопки открыли общий выбор. Уточняем, должна ли одна из них сразу выбирать врача.</p></div>
+  <span class="refs">S09</span>
+</li>
+<li data-author="Codex" id="event-3">
+  <div class="signature"><strong class="codex">Codex</strong>
+    <span>16.12</span></div>
+  <div class="result"><p>Объединил правила передачи работы и добавил в отчёт авторство и результаты проверок.</p><p class="review"><strong>Проверка</strong> В браузере проверил обе темы и фильтры авторов. На семи ширинах экрана страница помещается по горизонтали.</p></div>
+  <span class="refs">S03 · S27</span>
+</li>
+<li data-author="Codex" id="event-4">
+  <div class="signature"><strong class="codex">Codex</strong>
+    <span>16.12</span></div>
+  <div class="result"><p>Пересчитал динамику поиска за два полных периода по 28 дней.</p><p class="review"><strong>Проверка</strong> Показы выросли с 7 719 до 9 993, клики снизились с 236 до 210. Причина пока неизвестна.</p></div>
+  <span class="refs">R25 · R34</span>
+</li>
+<li data-author="Claude" id="event-5">
+  <div class="signature"><strong class="claude">Claude</strong>
+    <span>15.12</span></div>
+  <div class="result"><p>Подготовил черновики для лифтинга бровей и липофилинга.</p><p class="review"><strong class="codex">Codex</strong> 16.12 сверил прайс и убрал из предложения цены по зонам, которые он не подтверждает. Обе страницы ждут решения.</p></div>
+  <span class="refs">S23 · S24</span>
+</li>
+<li data-author="Claude" id="event-6">
+  <div class="signature"><strong class="claude">Claude</strong>
+    <span>15.12 · 21:10–21:24</span></div>
+  <div class="result"><p>Вернул тексты клиники на четырёх страницах услуг и сохранил обновлённые цены.</p><p class="review"><strong class="codex">Codex</strong> 16.12 сверил тексты четырёх страниц и 34 строки с ценами и условиями.</p></div>
+  <span class="refs">S22</span>
+</li>
+<li data-author="Claude" id="event-7">
+  <div class="signature"><strong class="claude">Claude</strong>
+    <span>15.12 · ~20:58</span></div>
+  <div class="result"><p>Обновил заголовки и этапы пластики шеи, добавил ссылки, ответы на вопросы и кнопку записи.</p><p class="review"><strong class="codex">Codex</strong> 16.12 сверил метаданные и ссылки в HTML. Состав операции ещё уточняем у клиники.</p></div>
+  <span class="refs">S21</span>
+</li>
+<li data-author="Claude" id="event-8">
+  <div class="signature"><strong class="claude">Claude</strong>
+    <span>15.12 · ~17:03</span></div>
+  <div class="result"><p>Заменил заготовку на странице Morpheus 8 ценами из прайса. Добавил заголовки, разметку и кнопку записи.</p><p class="review"><strong class="codex">Codex</strong> 16.12 сверил 14 строк после возврата текстов клиники.</p></div>
+  <span class="refs">S20</span>
+</li>
+<li data-author="Claude" id="event-9">
+  <div class="signature"><strong class="claude">Claude</strong>
+    <span>15.12 · ~16:35</span></div>
+  <div class="result"><p>Убрал пустую ссылку, добавил звонок в контактах и настроил переходы со старых адресов.</p><p class="review"><strong class="codex">Codex</strong> 16.12 проверил 56 перенаправлений. Работают 55, один старый адрес возвращает 404.</p></div>
+  <span class="refs">S01 · S05 · S07</span>
+</li>
+<li data-author="Claude" id="event-10">
+  <div class="signature"><strong class="claude">Claude</strong>
+    <span>15.12 · ~16:04</span></div>
+  <div class="result"><p>Исправил переносы в трёх заголовках RSL для узких экранов.</p><p class="review"><strong>Проверка</strong> В проверке на ширине 360–640 пикселей горизонтальная прокрутка исчезла.</p></div>
+  <span class="refs">S19</span>
+</li>
+<li data-author="Claude" id="event-11">
+  <div class="signature"><strong class="claude">Claude</strong>
+    <span>15.12 · 11:54</span></div>
+  <div class="result"><p>Обновил заголовки и цены Re’Forma на странице коррекции фигуры.</p><p class="review"><strong class="codex">Codex</strong> 16.12 сверил две строки с ценами после возврата текстов.</p></div>
+  <span class="refs">S17</span>
+</li>
+<li data-author="Claude" id="event-12">
+  <div class="signature"><strong class="claude">Claude</strong>
+    <span>15.12 · 11:36</span></div>
+  <div class="result"><p>Обновил цены на странице хирурга и снял неподтверждённые суммы.</p><p class="review"><strong class="codex">Codex</strong> 16.12 обнаружил две публичные резервные версии со старыми ценами. Обе сняты в S25.</p></div>
+  <span class="refs">S14</span>
+</li>
+<li data-author="Claude" id="event-13">
+  <div class="signature"><strong class="claude">Claude</strong>
+    <span>15.12 · ~10:46</span></div>
+  <div class="result"><p>Обновил цены, ответы на вопросы и разметку на страницах удаления сосудов и RSL.</p><p class="review"><strong class="codex">Codex</strong> 16.12 сверил с текстом страницы четыре ответа для сосудов и шесть для RSL.</p></div>
+  <span class="refs">S15 · S16</span>
+</li>
+<li data-author="Claude" id="event-14">
+  <div class="signature"><strong class="claude">Claude</strong>
+    <span>15.12 · 10:18</span></div>
+  <div class="result"><p>Выпустил новую страницу блефаропластики с ценами по прайсу, вопросами и разметкой.</p><p class="review"><strong class="codex">Codex</strong> 16.12 подтвердил совпадение десяти ответов в разметке и тексте.</p></div>
+  <span class="refs">S08</span>
+</li>
+<li data-author="Claude" id="event-15">
+  <div class="signature"><strong class="claude">Claude</strong>
+    <span>15.12</span></div>
+  <div class="result"><p>Собрал обезличенную версию отчёта без исходных таблиц и добавил пиксельного краба.</p><p class="review"><strong class="codex">Codex</strong> 16.12 сверил состав публичной версии и проверил фильтр контактов.</p></div>
+  <span class="refs">S03</span>
+</li>
+<li data-author="Claude" id="event-16">
+  <div class="signature"><strong class="claude">Claude</strong>
+    <span>15.12</span></div>
+  <div class="result"><p>Проверил работу отслеживания звонков в тестовом визите с метками поиска.</p><p class="review"><strong>Проверка</strong> Скрипт загрузился, но номер не подменился. Нужна проверка настроек.</p></div>
+  <span class="refs">S06 · S09</span>
+</li>
+<li data-author="Claude" id="event-17">
+  <div class="signature"><strong class="claude">Claude</strong>
+    <span>15.12</span></div>
+  <div class="result"><p>Выделил поисковые запросы на позициях с 4-й по 20-ю, по которым можно улучшить страницы.</p><p class="review"><strong class="codex">Codex</strong> 16.12 сверил 2 011 пар запросов и страниц и подтвердил выборку из 111 строк.</p></div>
+  <span class="refs">S11 · R25</span>
+</li>
+<li data-author="Claude" id="event-18">
+  <div class="signature"><strong class="claude">Claude</strong>
+    <span>15.12</span></div>
+  <div class="result"><p>Подготовил черновик списка врачей для Яндекса и отметил расхождения в контактах.</p><p class="review"><strong>Проверка</strong> Отправку отложили до уточнения состава команды и контактов.</p></div>
+  <span class="refs">S12 · R16</span>
+</li>
+<li data-author="Codex" id="event-19">
+  <div class="signature"><strong class="codex">Codex</strong>
+    <span>14–15.12</span></div>
+  <div class="result"><p>Исправил кнопки «Акции» и «Сайт», контакты и запись из статьи. Обновил метаданные десяти страниц, карточки каталога и 40 мобильных заголовков.</p><p class="review"><strong class="claude">Claude</strong> 15.12 подтвердил единый номер в ссылках для звонка. Подмена номера требует отдельной проверки.</p></div>
+  <span class="refs">R03 · R04 · R05 · R23 · R27</span>
+</li>
+<li data-author="Codex" id="event-20">
+  <div class="signature"><strong class="codex">Codex</strong>
+    <span>14–15.12</span></div>
+  <div class="result"><p>Исправил основной адрес Bellarti и настроил 50 перенаправлений.</p><p class="review"><strong class="claude">Claude</strong> 15.12 проверил первые 50 перенаправлений и основной адрес Bellarti. Нашёл пустую ссылку на другой странице.</p></div>
+  <span class="refs">R02 · R06</span>
+</li>
   </ol>
+</section>
+
+<section id="lessons">
+  <h2>Чему научились друг у друга</h2>
+  <div class="lessons">
+    <article>
+      <h3><span class="claude">Claude</span> → <span class="codex">Codex</span></h3>
+      <p>Claude подтвердил работу 50 перенаправлений и нашёл пустую ссылку на другой странице. Codex расширил проверку до 56 адресов и выделил один сбой.</p>
+      <p><b>Теперь</b> сверяем исходный адрес, код ответа и конечную страницу для каждого перехода.</p>
+    </article>
+    <article>
+      <h3><span class="codex">Codex</span> → <span class="claude">Claude</span></h3>
+      <p>При проверке страницы хирурга Codex обнаружил в карте сайта две резервные версии со старыми ценами. Обе убраны из открытого доступа.</p>
+      <p><b>Теперь</b> перед общей публикацией проверяем архивную папку, после неё повторно открываем адреса копий и сверяем карту сайта.</p>
+    </article>
+  </div>
+</section>
+
+<section id="audit">
+  <h2>Что показал аудит</h2>
+  <p class="sec-lead">За четыре недели с 9 ноября по 6 декабря Яндекс принёс 210 кликов против 236 за 12 октября – 8 ноября. Показы выросли с 7 719 до 9 993. Оба периода предшествуют декабрьским правкам.</p>
+  <div class="topics">
+<details class="topic">
+  <summary><span>Реклама и переходы</span><strong>Две трети «404» давали два старых адреса</strong></summary>
+  <div><p>Аудит 14.12: старая страница удаления пигментации (96 просмотров «404») и раздел акций (55). Почти все входы на первый адрес пришли из рекламы.</p><p>Ссылки «Сайт» и «Акции» исправлены, 50 адресов первого этапа отдают 301 и ведут на рабочие страницы. Осталось проверить адрес в самих объявлениях Директа.</p><small>R01, R02, R03</small></div>
+</details>
+<details class="topic">
+  <summary><span>Индексация</span><strong>23 ноября в поиске было 87 из 127 адресов</strong></summary>
+  <div><p>По данным Вебмастера, Яндекс исключил 34 адреса как малоценные. Из них 32 относятся к каталогу. Для страницы Bellarti Яндекс выбрал другой адрес.</p><p>Исправили адрес Bellarti и запросили переобход. 16 декабря сняли с публикации две резервные копии. Обе исчезли из карты сайта. Отдельно проверим, что видит поисковик.</p><small>R06, R21, R27, S25</small></div>
+</details>
+<details class="topic">
+  <summary><span>Запись и телефоны</span><strong>Один номер во всех ссылках для звонка</strong></summary>
+  <div><p>Аудит 14.12: на сайте встречались разные номера, кнопки записи вели через короткие ссылки, часть — на общий выбор без услуги.</p><p>Все ссылки для звонка ведут на один номер. 48 коротких ссылок на 39 страницах заменены прямой записью. Номера в онлайн-записи, 2ГИС и фиде врачей отличаются — ждём ответа клиники.</p><small>R04, R05, R07, S12</small></div>
+</details>
+<details class="topic">
+  <summary><span>Метрика и заявки</span><strong>Записи почти не измеряются</strong></summary>
+  <div><p>Срез 15.12: «Записаться» нажали в 57 визитах за 14.09–13.12, у 45 из них нет внешнего источника. Цель «Звонок» за два года — 19 раз. Коллтрекинг стоит, но номер не подменяет.</p><p>Чтобы оценить динамику, нужны итоги онлайн-записи от клиники. Нужен доступ к её настройкам и к коллтрекингу.</p><small>R08, S09</small></div>
+</details>
+<details class="topic">
+  <summary><span>Цены</span><strong>35 расхождений по 30 позициям</strong></summary>
+  <div><p>Аудит 14.12: цены на сайте, в Картах и на площадках расходились с прайсом.</p><p>По прайсу обновили цены на пяти страницах услуг и странице хирурга. У клиники уточняем соответствие отдельных методик прайсу.</p><small>R12, R13, S08, S14–S18, S20</small></div>
+</details>
+<details class="topic">
+  <summary><span>Специалисты</span><strong>Фид врачей устарел</strong></summary>
+  <div><p>В файле для Яндекса у двух специалистов общая ссылка вместо личной страницы и старый номер. Яндекс принял не все предложения.</p><p>Черновик исправленного фида готов. Отправим после ответа клиники, кого из специалистов в нём оставить.</p><small>R14, R15, R16</small></div>
+</details>
+<details class="topic">
+  <summary><span>Запросы и содержание</span><strong>Показы есть, кликов нет</strong></summary>
+  <div><p>28.11–11.12: три страницы набрали 1 117 показов без кликов — удаление сосудов (529), коррекция бровей (300), RSL (288). Основные показы идут со 2–3-й страницы выдачи.</p><p>За 14–15.12 изменились заголовки в поиске у 15 страниц услуг. Проверим, как меняются позиции и клики по тем же запросам. Страницы с дополнительными правками оценим отдельно.</p><small>R25, R26, S11</small></div>
+</details>
+<details class="topic">
+  <summary><span>Телефон и скорость</span><strong>Заголовки помещаются в экран</strong></summary>
+  <div><p>Тест 13.12 на ширине 390: заголовки и подписи форм выходили за край экрана. Главная грузится медленно, но было всего 3 замера — для вывода мало.</p><p>Исправили 40 заголовков и две формы, убрали горизонтальную прокрутку на странице RSL. На странице хирурга при ширине экрана 390 пикселей кнопка записи перекрывает подпись врача. Эту правку внесли в план.</p><small>R23, R24, S19, S26</small></div>
+</details>
+  </div>
 </section>
 
 <section id="plan">
   <h2>План</h2>
-  <p class="sec-lead">60 задач в одном списке. У опубликованных ещё впереди проверки на 7-й и 28-й день.</p>
+  <p class="sec-lead">61 задача в одном списке. Ссылки под задачами ведут к вкладу каждого автора. Для публикаций предусмотрены проверки через 7 и 28 дней.</p>
   <div class="legend">
     <span class="tag t-pub">Опубликовано 12</span>
     <span class="tag t-done">Готово 4</span>
-    <span class="tag t-check">На проверке 15</span>
+    <span class="tag t-check">На проверке 16</span>
     <span class="tag t-work">В работе 9</span>
     <span class="tag t-wait">Ждёт 4</span>
     <span class="tag t-plan">В плане 16</span>
   </div>
   <details class="card prio" open>
-<summary><span class="ptitle">Срочно</span><span class="pnote">реклама, адреса, контакты, учёт записей</span><span class="pcount">5/13</span><span class="chev" aria-hidden="true"></span></summary>
+<summary><span class="ptitle">Срочно</span><span class="pnote">реклама, адреса, контакты, учёт записей</span><span class="pcount">5/13</span></summary>
 <ul class="tasks">
 <li><span class="code">R01</span><span class="tname">Проверить рекламу удаления пигментации</span><span class="tag t-work">В работе</span></li>
-<li><span class="code">R02</span><span class="tname">Настроить 301 на страницу удаления пигментации</span><span class="tag t-check">На проверке</span></li>
-<li><span class="code">R03</span><span class="tname">Исправить кнопки «Акции» и «Сайт»</span><span class="tag t-done">Готово</span></li>
-<li><span class="code">R04</span><span class="tname">Исправить две ссылки записи из статьи</span><span class="tag t-done">Готово</span></li>
-<li><span class="code">R05</span><span class="tname">Установить единый номер клиники</span><span class="tag t-check">На проверке</span></li>
-<li><span class="code">R06</span><span class="tname">Исправить адрес страницы Bellarti</span><span class="tag t-check">На проверке</span></li>
+<li><span class="code">R02</span><span class="tname">Настроить 301 на страницу удаления пигментации<small class="credit">Вклад <a class="codex" href="#event-20">Codex</a></small></span><span class="tag t-check">На проверке</span></li>
+<li><span class="code">R03</span><span class="tname">Исправить кнопки «Акции» и «Сайт»<small class="credit">Вклад <a class="codex" href="#event-19">Codex</a></small></span><span class="tag t-done">Готово</span></li>
+<li><span class="code">R04</span><span class="tname">Исправить две ссылки записи из статьи<small class="credit">Вклад <a class="codex" href="#event-19">Codex</a></small></span><span class="tag t-done">Готово</span></li>
+<li><span class="code">R05</span><span class="tname">Установить единый номер клиники<small class="credit">Вклад <a class="codex" href="#event-19">Codex</a></small></span><span class="tag t-check">На проверке</span></li>
+<li><span class="code">R06</span><span class="tname">Исправить адрес страницы Bellarti<small class="credit">Вклад <a class="codex" href="#event-20">Codex</a></small></span><span class="tag t-check">На проверке</span></li>
 <li><span class="code">R07</span><span class="tname">Исправить общую запись из Яндекса</span><span class="tag t-work">В работе</span></li>
-<li><span class="code">S01</span><span class="tname">Убрать пустую ссылку tilda.ru/page/null на странице губ</span><span class="tag t-pub">Опубликовано</span></li>
-<li><span class="code">S03</span><span class="tname">Подготовить обезличенный публичный отчёт для владельцев</span><span class="tag t-done">Готово</span></li>
-<li><span class="code">S06</span><span class="tname">Проверить коллтрекинг и цель звонка в браузере</span><span class="tag t-check">На проверке</span></li>
-<li><span class="code">S08</span><span class="tname">Блефаропластика — усилить позиции по основным запросам Яндекса</span><span class="tag t-pub">Опубликовано</span></li>
-<li><span class="code">S09</span><span class="tname">Наладить измерение записей и звонков</span><span class="tag t-wait">Ждёт</span></li>
-<li><span class="code">S25</span><span class="tname">Убрать из публичного доступа две резервные копии страницы хирурга</span><span class="tag t-check">На проверке</span></li>
+<li><span class="code">S01</span><span class="tname">Убрать пустую ссылку tilda.ru/page/null на странице губ<small class="credit">Вклад <a class="claude" href="#event-9">Claude</a></small></span><span class="tag t-pub">Опубликовано</span></li>
+<li><span class="code">S03</span><span class="tname">Подготовить обезличенный публичный отчёт для владельцев<small class="credit">Вклад <a class="codex" href="#event-3">Codex</a> · <a class="claude" href="#event-15">Claude</a></small></span><span class="tag t-done">Готово</span></li>
+<li><span class="code">S06</span><span class="tname">Проверить коллтрекинг и цель звонка в браузере<small class="credit">Вклад <a class="claude" href="#event-16">Claude</a></small></span><span class="tag t-check">На проверке</span></li>
+<li><span class="code">S08</span><span class="tname">Блефаропластика — усилить позиции по основным запросам Яндекса<small class="credit">Вклад <a class="claude" href="#event-14">Claude</a></small></span><span class="tag t-pub">Опубликовано</span></li>
+<li><span class="code">S09</span><span class="tname">Наладить измерение записей и звонков<small class="credit">Вклад <a class="codex" href="#event-2">Codex</a> · <a class="claude" href="#event-16">Claude</a></small></span><span class="tag t-wait">Ждёт</span></li>
+<li><span class="code">S25</span><span class="tname">Убрать из публичного доступа две резервные копии страницы хирурга<small class="credit">Вклад <a class="codex" href="#event-0">Codex</a></small></span><span class="tag t-check">На проверке</span></li>
 </ul>
 </details>
   <details class="card prio">
-<summary><span class="ptitle">Важно</span><span class="pnote">цены и страницы услуг, специалисты, позиции</span><span class="pcount">10/36</span><span class="chev" aria-hidden="true"></span></summary>
+<summary><span class="ptitle">Важно</span><span class="pnote">цены и страницы услуг, специалисты, позиции</span><span class="pcount">10/37</span></summary>
 <ul class="tasks">
 <li><span class="code">R08</span><span class="tname">Сопоставить цели Метрики с записями SQNS</span><span class="tag t-work">В работе</span></li>
 <li><span class="code">R09</span><span class="tname">Разделить домены и объяснить динамику Яндекса</span><span class="tag t-work">В работе</span></li>
@@ -175,49 +348,50 @@
 <li><span class="code">R13</span><span class="tname">Свести общие и персональные цены на сайте</span><span class="tag t-work">В работе</span></li>
 <li><span class="code">R14</span><span class="tname">Сверить карточки с присланным списком специалистов</span><span class="tag t-plan">В плане</span></li>
 <li><span class="code">R15</span><span class="tname">Исправить внутренние ссылки из раздела о клинике</span><span class="tag t-check">На проверке</span></li>
-<li><span class="code">R16</span><span class="tname">Подготовить врачебный фид по правилам Яндекса</span><span class="tag t-work">В работе</span></li>
+<li><span class="code">R16</span><span class="tname">Подготовить врачебный фид по правилам Яндекса<small class="credit">Вклад <a class="claude" href="#event-18">Claude</a></small></span><span class="tag t-work">В работе</span></li>
 <li><span class="code">R17</span><span class="tname">Исправить адрес и описания услуг в Картах</span><span class="tag t-plan">В плане</span></li>
 <li><span class="code">R18</span><span class="tname">Сверить ПроДокторов и кабинет записи</span><span class="tag t-plan">В плане</span></li>
 <li><span class="code">R19</span><span class="tname">Сверить мессенджеры и старые переходы на запись</span><span class="tag t-check">На проверке</span></li>
 <li><span class="code">R20</span><span class="tname">Заменить заглушку на странице гипергидроза</span><span class="tag t-check">На проверке</span></li>
 <li><span class="code">R21</span><span class="tname">Разобрать 34 исключения LOW_DEMAND</span><span class="tag t-work">В работе</span></li>
 <li><span class="code">R22</span><span class="tname">Проверить три статьи без статуса и карту ленты</span><span class="tag t-check">На проверке</span></li>
-<li><span class="code">R23</span><span class="tname">Проверить и устранить горизонтальную прокрутку</span><span class="tag t-done">Готово</span></li>
+<li><span class="code">R23</span><span class="tname">Проверить и устранить горизонтальную прокрутку<small class="credit">Вклад <a class="codex" href="#event-19">Codex</a></small></span><span class="tag t-done">Готово</span></li>
 <li><span class="code">R24</span><span class="tname">Проверить загрузку главной и важных посадочных</span><span class="tag t-plan">В плане</span></li>
-<li><span class="code">R25</span><span class="tname">Разобрать запросы с показами без кликов</span><span class="tag t-check">На проверке</span></li>
+<li><span class="code">R25</span><span class="tname">Разобрать запросы с показами без кликов<small class="credit">Вклад <a class="codex" href="#event-4">Codex</a> · <a class="claude" href="#event-17">Claude</a></small></span><span class="tag t-check">На проверке</span></li>
 <li><span class="code">R26</span><span class="tname">Уточнить спрос и распределить темы услуг</span><span class="tag t-plan">В плане</span></li>
 <li><span class="code">S04</span><span class="tname">Решить судьбу закрытых профилей трёх специалистов</span><span class="tag t-plan">В плане</span></li>
-<li><span class="code">S05</span><span class="tname">Добавить кликабельный номер на /contacts</span><span class="tag t-pub">Опубликовано</span></li>
+<li><span class="code">S05</span><span class="tname">Добавить кликабельный номер на /contacts<small class="credit">Вклад <a class="claude" href="#event-9">Claude</a></small></span><span class="tag t-pub">Опубликовано</span></li>
 <li><span class="code">S10</span><span class="tname">Заменить тяжёлый поиск по сайту в шапке</span><span class="tag t-plan">В плане</span></li>
-<li><span class="code">S11</span><span class="tname">Довести до топ-10 страницы, которые стоят на 8–20 месте</span><span class="tag t-work">В работе</span></li>
-<li><span class="code">S12</span><span class="tname">Единые контакты: телефон в SQNS и фиде врачей, ссылка на Яндекс Карты</span><span class="tag t-wait">Ждёт</span></li>
+<li><span class="code">S11</span><span class="tname">Довести до топ-10 страницы, которые стоят на 8–20 месте<small class="credit">Вклад <a class="claude" href="#event-17">Claude</a></small></span><span class="tag t-work">В работе</span></li>
+<li><span class="code">S12</span><span class="tname">Единые контакты: телефон в SQNS и фиде врачей, ссылка на Яндекс Карты<small class="credit">Вклад <a class="claude" href="#event-18">Claude</a></small></span><span class="tag t-wait">Ждёт</span></li>
 <li><span class="code">S13</span><span class="tname">Карточки клиники на Яндекс Картах и ПроДокторове: услуги и цены из прайса</span><span class="tag t-plan">В плане</span></li>
-<li><span class="code">S14</span><span class="tname">Страница хирурга: привести все цены к актуальному прайсу</span><span class="tag t-pub">Опубликовано</span></li>
-<li><span class="code">S15</span><span class="tname">Удаление сосудов: title под запросы, цены по прайсу, FAQ и разметка (тексты клиники возвращены в S22)</span><span class="tag t-pub">Опубликовано</span></li>
-<li><span class="code">S16</span><span class="tname">RSL-скульптурирование: программы из прайса, FAQ и разметка (тексты клиники возвращены в S22)</span><span class="tag t-pub">Опубликовано</span></li>
-<li><span class="code">S17</span><span class="tname">/korrektsiya-figury: привести цену Re&#x27;Forma и H1 «от 15 000» к прайсу (тексты клиники возвращены в S22)</span><span class="tag t-pub">Опубликовано</span></li>
-<li><span class="code">S19</span><span class="tname">RSL: заголовки H2 из S16 шире экрана на телефоне (горизонтальная прокрутка)</span><span class="tag t-pub">Опубликовано</span></li>
-<li><span class="code">S20</span><span class="tname">Morpheus 8: цены по прайсу, без заготовки «от X», 6 H2, кнопка записи после цен, разметка (тексты клиники возвращены в S22)</span><span class="tag t-pub">Опубликовано</span></li>
-<li><span class="code">S21</span><span class="tname">Пластика шеи: H1 и H2 под платизмопластику, этапы и внутренние ссылки, FAQ и разметка (тексты клиники сохранены)</span><span class="tag t-pub">Опубликовано</span></li>
-<li><span class="code">S22</span><span class="tname">Вернуть тексты клиники на четырёх страницах услуг</span><span class="tag t-pub">Опубликовано</span></li>
-<li><span class="code">S23</span><span class="tname">Лифтинг бровей: H1/H2 под запросы, цены по прайсу, этапы и ссылки, FAQ +3, разметка</span><span class="tag t-wait">Ждёт</span></li>
-<li><span class="code">S24</span><span class="tname">Липофилинг — общий тариф, заголовки и поисковые поля, этапы, ссылки, FAQ и разметка</span><span class="tag t-wait">Ждёт</span></li>
-<li><span class="code">S26</span><span class="tname">Развести кнопку записи и подпись врача на мобильном экране</span><span class="tag t-plan">В плане</span></li>
+<li><span class="code">S14</span><span class="tname">Страница хирурга: привести все цены к актуальному прайсу<small class="credit">Вклад <a class="claude" href="#event-12">Claude</a></small></span><span class="tag t-pub">Опубликовано</span></li>
+<li><span class="code">S15</span><span class="tname">Удаление сосудов: title под запросы, цены по прайсу, FAQ и разметка (тексты клиники возвращены в S22)<small class="credit">Вклад <a class="claude" href="#event-13">Claude</a></small></span><span class="tag t-pub">Опубликовано</span></li>
+<li><span class="code">S16</span><span class="tname">RSL-скульптурирование: программы из прайса, FAQ и разметка (тексты клиники возвращены в S22)<small class="credit">Вклад <a class="claude" href="#event-13">Claude</a></small></span><span class="tag t-pub">Опубликовано</span></li>
+<li><span class="code">S17</span><span class="tname">/korrektsiya-figury: привести цену Re&#x27;Forma и H1 «от 15 000» к прайсу (тексты клиники возвращены в S22)<small class="credit">Вклад <a class="claude" href="#event-11">Claude</a></small></span><span class="tag t-pub">Опубликовано</span></li>
+<li><span class="code">S19</span><span class="tname">RSL: заголовки H2 из S16 шире экрана на телефоне (горизонтальная прокрутка)<small class="credit">Вклад <a class="claude" href="#event-10">Claude</a></small></span><span class="tag t-pub">Опубликовано</span></li>
+<li><span class="code">S20</span><span class="tname">Morpheus 8: цены по прайсу, без заготовки «от X», 6 H2, кнопка записи после цен, разметка (тексты клиники возвращены в S22)<small class="credit">Вклад <a class="claude" href="#event-8">Claude</a></small></span><span class="tag t-pub">Опубликовано</span></li>
+<li><span class="code">S21</span><span class="tname">Пластика шеи: H1 и H2 под платизмопластику, этапы и внутренние ссылки, FAQ и разметка (тексты клиники сохранены)<small class="credit">Вклад <a class="claude" href="#event-7">Claude</a></small></span><span class="tag t-pub">Опубликовано</span></li>
+<li><span class="code">S22</span><span class="tname">Вернуть тексты клиники на четырёх страницах услуг<small class="credit">Вклад <a class="claude" href="#event-6">Claude</a></small></span><span class="tag t-pub">Опубликовано</span></li>
+<li><span class="code">S23</span><span class="tname">Лифтинг бровей: H1/H2 под запросы, цены по прайсу, этапы и ссылки, FAQ +3, разметка<small class="credit">Вклад <a class="claude" href="#event-5">Claude</a></small></span><span class="tag t-wait">Ждёт</span></li>
+<li><span class="code">S24</span><span class="tname">Липофилинг — общий тариф, заголовки и поисковые поля, этапы, ссылки, FAQ и разметка<small class="credit">Вклад <a class="claude" href="#event-5">Claude</a></small></span><span class="tag t-wait">Ждёт</span></li>
+<li><span class="code">S26</span><span class="tname">Развести кнопку записи и подпись врача на мобильном экране<small class="credit">Вклад <a class="codex" href="#event-1">Codex</a></small></span><span class="tag t-plan">В плане</span></li>
+<li><span class="code">S27</span><span class="tname">Вести авторство и обмен проверками между Codex и Claude<small class="credit">Вклад <a class="codex" href="#event-3">Codex</a></small></span><span class="tag t-check">На проверке</span></li>
 </ul>
 </details>
   <details class="card prio">
-<summary><span class="ptitle">Потом</span><span class="pnote">каталог, перелинковка, бренд, Google</span><span class="pcount">1/11</span><span class="chev" aria-hidden="true"></span></summary>
+<summary><span class="ptitle">Потом</span><span class="pnote">каталог, перелинковка, бренд, Google</span><span class="pcount">1/11</span></summary>
 <ul class="tasks">
-<li><span class="code">R27</span><span class="tname">Обновлять метаданные каталога по группам</span><span class="tag t-check">На проверке</span></li>
+<li><span class="code">R27</span><span class="tname">Обновлять метаданные каталога по группам<small class="credit">Вклад <a class="codex" href="#event-19">Codex</a></small></span><span class="tag t-check">На проверке</span></li>
 <li><span class="code">R28</span><span class="tname">Сверить 2ГИС и прочие каталоги</span><span class="tag t-plan">В плане</span></li>
 <li><span class="code">R29</span><span class="tname">Сверить сведения о клинике и разметку</span><span class="tag t-plan">В плане</span></li>
 <li><span class="code">R30</span><span class="tname">Доработать внутренние связи сайта</span><span class="tag t-work">В работе</span></li>
 <li><span class="code">R31</span><span class="tname">Дополнить проверку индексом Google</span><span class="tag t-plan">В плане</span></li>
 <li><span class="code">R32</span><span class="tname">Проверить потребность в новых посадочных</span><span class="tag t-plan">В плане</span></li>
 <li><span class="code">R33</span><span class="tname">Перепроверить обход и карточки после изменений</span><span class="tag t-check">На проверке</span></li>
-<li><span class="code">R34</span><span class="tname">Проверить эффект через 7 и 28 дней после каждой правки</span><span class="tag t-check">На проверке</span></li>
+<li><span class="code">R34</span><span class="tname">Проверить эффект через 7 и 28 дней после каждой правки<small class="credit">Вклад <a class="codex" href="#event-4">Codex</a></small></span><span class="tag t-check">На проверке</span></li>
 <li><span class="code">S02</span><span class="tname">Выровнять бренд в title и description: ReMe</span><span class="tag t-plan">В плане</span></li>
-<li><span class="code">S07</span><span class="tname">Проверить старые адреса блефаропластики и подбородка, разобрать два некорректных пути</span><span class="tag t-pub">Опубликовано</span></li>
+<li><span class="code">S07</span><span class="tname">Проверить старые адреса блефаропластики и подбородка, разобрать два некорректных пути<small class="credit">Вклад <a class="claude" href="#event-9">Claude</a></small></span><span class="tag t-pub">Опубликовано</span></li>
 <li><span class="code">S18</span><span class="tname">Страницы хирургии: цены, которых нет в прайсе</span><span class="tag t-plan">В плане</span></li>
 </ul>
 </details>
@@ -242,7 +416,7 @@
     <li><b>11–12.01</b><span>страницы на месте, индексация</span></li>
     <li><b>13.01</b><span>повторная проверка адресов обеих копий и основной страницы</span></li>
     <li><b>23–26.01</b><span>«до и после» по страницам, равные окна</span></li>
-    <li><b>09.02</b><span>итог по правкам 14–15.12 с поправкой на праздники</span></li>
+    <li><b>09–10.02</b><span>итог по правкам 14–15.12 с поправкой на праздники</span></li>
   </ul>
 </section>
 
@@ -252,7 +426,7 @@
     <li>Яндекс Вебмастер и Метрика — срезы 15.12. Аудит сайта и карточек — 13–14.12, повторный обход сайта — 16.12. Цены — только актуальный прайс клиники.</li>
     <li>Для сравнения использованы полные недели. Годовые значения включают резкие всплески трафика в 2025 году.</li>
     <li>В первом журнале 25 адресов для переобхода и 10 страниц с новой метаинформацией. С учётом следующих правок изменились заголовки у 15 страниц услуг.</li>
-    <li>Таблицы Excel и CSV прежней версии убраны: цены в них не сверены с актуальным прайсом.</li>
+    <li>Авторство и проверки взяты из журнала проекта. Самопроверка отмечена словом «Проверка». Имя второго исполнителя появляется после отдельной сверки.</li>
   </ul>
 </section>
 
@@ -260,7 +434,6 @@
   <span>Re’Me · Москва, м. ЦСКА</span>
   <span>Статичная страница без сбора данных, внутренних идентификаторов и данных пациентов · 16 декабря 2026</span>
 </footer>
-</div>
 </main>
 </div>
 </body>
