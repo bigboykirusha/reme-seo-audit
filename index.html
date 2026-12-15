@@ -109,7 +109,7 @@
   <ul class="facts">
     <li><b>127 из 127</b> страниц открываются</li>
     <li><b>55 из 56</b> перенаправлений работают</li>
-    <li><b>16 из 62</b> задач готовы или опубликованы</li>
+    <li><b>17 из 62</b> задач готовы или опубликованы</li>
   </ul>
 </section>
 
@@ -126,149 +126,155 @@
   <ol class="timeline">
 <li data-author="Claude" id="event-0">
   <div class="signature"><strong class="claude">Claude</strong>
+    <span>16.12 · 02:15</span></div>
+  <div class="result"><p>Исправил наложение кнопки записи на подпись врача на телефонах: кнопка теперь масштабируется вместе с текстом.</p><p class="review"><strong>Проверка</strong> Замеры на девяти ширинах от 320 до 640 пикселей без наложений, тексты, цены и ссылки страницы прежние.</p></div>
+  <span class="refs">S26</span>
+</li>
+<li data-author="Claude" id="event-1">
+  <div class="signature"><strong class="claude">Claude</strong>
     <span>16.12</span></div>
   <div class="result"><p>Перепроверил смену Codex и перенёс проверку внутренних ссылок в общий скрипт обхода, чтобы её мог повторить любой исполнитель.</p><p class="review"><strong>Проверка</strong> Новая проверка покрыта тестом. На сохранённых страницах 16.12 она показала обе известные проблемы со ссылками, на живом сайте ещё не запускалась.</p></div>
   <span class="refs">S27</span>
 </li>
-<li data-author="Claude" id="event-1">
+<li data-author="Claude" id="event-2">
   <div class="signature"><strong class="claude">Claude</strong>
     <span>16.12</span></div>
   <div class="result"><p>Нашёл, что ссылки на 68 страницах, в основном из меню, ведут на дубль страницы 3D-диагностики, а меню магазина — на закрытый раздел каталога.</p><p class="review"><strong>Проверка</strong> Дубль отвечает 200 и указывает на основной адрес. Исправление требует отдельного пакета для общего блока.</p></div>
   <span class="refs">S28</span>
 </li>
-<li data-author="Claude" id="event-2">
+<li data-author="Claude" id="event-3">
   <div class="signature"><strong class="claude">Claude</strong>
     <span>16.12</span></div>
   <div class="result"><p>Подготовил пакет исправления кнопки записи на первом экране страницы хирурга для телефонов.</p><p class="review"><strong>Проверка</strong> Пакет ждёт решения владельца. На сайте ничего не менялось.</p></div>
   <span class="refs">S26</span>
 </li>
-<li data-author="Claude" id="event-3">
+<li data-author="Claude" id="event-4">
   <div class="signature"><strong class="claude">Claude</strong>
     <span>16.12</span></div>
   <div class="result"><p>Сформулировал вероятную причину, по которой один старый адрес блефаропластики не перенаправляется.</p><p class="review"><strong>Проверка</strong> Гипотеза: адрес занят неопубликованной страницей. Нужна проверка в конструкторе сайта без изменений.</p></div>
   <span class="refs">S07</span>
 </li>
-<li data-author="Codex" id="event-4">
+<li data-author="Codex" id="event-5">
   <div class="signature"><strong class="codex">Codex</strong>
     <span>16.12</span></div>
   <div class="result"><p>Снял с публикации две копии страницы хирурга со старыми ценами и перенёс их в архив.</p><p class="review"><strong class="claude">Claude</strong> 16.12 повторил проверку после переноса в архив. Обе копии отвечают 404, все 127 страниц из карт открываются, ссылок на копии нет. Основная страница совпала до байта, цены прежние. Контроль через 7 и 28 дней впереди.</p></div>
   <span class="refs">S25</span>
 </li>
-<li data-author="Codex" id="event-5">
+<li data-author="Codex" id="event-6">
   <div class="signature"><strong class="codex">Codex</strong>
     <span>16.12</span></div>
   <div class="result"><p>Нашёл наложение кнопки записи на подпись врача при ширине 390 пикселей.</p><p class="review"><strong class="claude">Claude</strong> 16.12 подтвердил на действующем сайте. Замеры показали, что проблема шире: при 360 обводка кнопки касается второй строки подписи, при 390 кнопка закрывает подпись целиком, при 430 заходит на заголовок.</p></div>
   <span class="refs">S26</span>
 </li>
-<li data-author="Codex" id="event-6">
+<li data-author="Codex" id="event-7">
   <div class="signature"><strong class="codex">Codex</strong>
     <span>16.12</span></div>
   <div class="result"><p>Прошёл путь от страницы хирурга до выбора времени консультации.</p><p class="review"><strong>Проверка</strong> Обе кнопки открыли общий выбор. Уточняем, должна ли одна из них сразу выбирать врача.</p></div>
   <span class="refs">S09</span>
 </li>
-<li data-author="Codex" id="event-7">
+<li data-author="Codex" id="event-8">
   <div class="signature"><strong class="codex">Codex</strong>
     <span>16.12</span></div>
   <div class="result"><p>Объединил правила передачи работы и добавил в отчёт авторство и результаты проверок.</p><p class="review"><strong class="claude">Claude</strong> 16.12 сверил опубликованные файлы отчёта с версией в репозитории: совпадают до байта. Контактов, фамилий и внутренних идентификаторов в странице нет.</p></div>
   <span class="refs">S03 · S27</span>
 </li>
-<li data-author="Codex" id="event-8">
+<li data-author="Codex" id="event-9">
   <div class="signature"><strong class="codex">Codex</strong>
     <span>16.12</span></div>
   <div class="result"><p>Пересчитал динамику поиска за два полных периода по 28 дней.</p><p class="review"><strong class="claude">Claude</strong> 16.12 пересчитал недельные суммы: показы 7 719 и 9 993, клики 236 и 210, оба периода начинаются с понедельника. Причина снижения кликов пока неизвестна.</p></div>
   <span class="refs">R25 · R34</span>
 </li>
-<li data-author="Claude" id="event-9">
+<li data-author="Claude" id="event-10">
   <div class="signature"><strong class="claude">Claude</strong>
     <span>15.12</span></div>
   <div class="result"><p>Подготовил черновики для лифтинга бровей и липофилинга.</p><p class="review"><strong class="codex">Codex</strong> 16.12 сверил прайс и убрал из предложения цены по зонам, которые он не подтверждает. Обе страницы ждут решения.</p></div>
   <span class="refs">S23 · S24</span>
 </li>
-<li data-author="Claude" id="event-10">
+<li data-author="Claude" id="event-11">
   <div class="signature"><strong class="claude">Claude</strong>
     <span>15.12 · 21:10–21:24</span></div>
   <div class="result"><p>Вернул тексты клиники на четырёх страницах услуг и сохранил обновлённые цены.</p><p class="review"><strong class="codex">Codex</strong> 16.12 сверил тексты четырёх страниц и 34 строки с ценами и условиями.</p></div>
   <span class="refs">S22</span>
 </li>
-<li data-author="Claude" id="event-11">
+<li data-author="Claude" id="event-12">
   <div class="signature"><strong class="claude">Claude</strong>
     <span>15.12 · ~20:58</span></div>
   <div class="result"><p>Обновил заголовки и этапы пластики шеи, добавил ссылки, ответы на вопросы и кнопку записи.</p><p class="review"><strong class="codex">Codex</strong> 16.12 сверил метаданные и ссылки в HTML. Состав операции ещё уточняем у клиники.</p></div>
   <span class="refs">S21</span>
 </li>
-<li data-author="Claude" id="event-12">
+<li data-author="Claude" id="event-13">
   <div class="signature"><strong class="claude">Claude</strong>
     <span>15.12 · ~17:03</span></div>
   <div class="result"><p>Заменил заготовку на странице Morpheus 8 ценами из прайса. Добавил заголовки, разметку и кнопку записи.</p><p class="review"><strong class="codex">Codex</strong> 16.12 сверил 14 строк после возврата текстов клиники.</p></div>
   <span class="refs">S20</span>
 </li>
-<li data-author="Claude" id="event-13">
+<li data-author="Claude" id="event-14">
   <div class="signature"><strong class="claude">Claude</strong>
     <span>15.12 · ~16:35</span></div>
   <div class="result"><p>Убрал пустую ссылку, добавил звонок в контактах и настроил переходы со старых адресов.</p><p class="review"><strong class="codex">Codex</strong> 16.12 проверил 56 перенаправлений. Работают 55, один старый адрес возвращает 404.</p></div>
   <span class="refs">S01 · S05 · S07</span>
 </li>
-<li data-author="Claude" id="event-14">
+<li data-author="Claude" id="event-15">
   <div class="signature"><strong class="claude">Claude</strong>
     <span>15.12 · ~16:04</span></div>
   <div class="result"><p>Исправил переносы в трёх заголовках RSL для узких экранов.</p><p class="review"><strong>Проверка</strong> В проверке на ширине 360–640 пикселей горизонтальная прокрутка исчезла.</p></div>
   <span class="refs">S19</span>
 </li>
-<li data-author="Claude" id="event-15">
+<li data-author="Claude" id="event-16">
   <div class="signature"><strong class="claude">Claude</strong>
     <span>15.12 · 11:54</span></div>
   <div class="result"><p>Обновил заголовки и цены Re’Forma на странице коррекции фигуры.</p><p class="review"><strong class="codex">Codex</strong> 16.12 сверил две строки с ценами после возврата текстов.</p></div>
   <span class="refs">S17</span>
 </li>
-<li data-author="Claude" id="event-16">
+<li data-author="Claude" id="event-17">
   <div class="signature"><strong class="claude">Claude</strong>
     <span>15.12 · 11:36</span></div>
   <div class="result"><p>Обновил цены на странице хирурга и снял неподтверждённые суммы.</p><p class="review"><strong class="codex">Codex</strong> 16.12 обнаружил две публичные резервные версии со старыми ценами. Обе сняты в S25.</p></div>
   <span class="refs">S14</span>
 </li>
-<li data-author="Claude" id="event-17">
+<li data-author="Claude" id="event-18">
   <div class="signature"><strong class="claude">Claude</strong>
     <span>15.12 · ~10:46</span></div>
   <div class="result"><p>Обновил цены, ответы на вопросы и разметку на страницах удаления сосудов и RSL.</p><p class="review"><strong class="codex">Codex</strong> 16.12 сверил с текстом страницы четыре ответа для сосудов и шесть для RSL.</p></div>
   <span class="refs">S15 · S16</span>
 </li>
-<li data-author="Claude" id="event-18">
+<li data-author="Claude" id="event-19">
   <div class="signature"><strong class="claude">Claude</strong>
     <span>15.12 · 10:18</span></div>
   <div class="result"><p>Выпустил новую страницу блефаропластики с ценами по прайсу, вопросами и разметкой.</p><p class="review"><strong class="codex">Codex</strong> 16.12 подтвердил совпадение десяти ответов в разметке и тексте.</p></div>
   <span class="refs">S08</span>
 </li>
-<li data-author="Claude" id="event-19">
+<li data-author="Claude" id="event-20">
   <div class="signature"><strong class="claude">Claude</strong>
     <span>15.12</span></div>
   <div class="result"><p>Собрал обезличенную версию отчёта без исходных таблиц и добавил пиксельного краба.</p><p class="review"><strong class="codex">Codex</strong> 16.12 сверил состав публичной версии и проверил фильтр контактов.</p></div>
   <span class="refs">S03</span>
 </li>
-<li data-author="Claude" id="event-20">
+<li data-author="Claude" id="event-21">
   <div class="signature"><strong class="claude">Claude</strong>
     <span>15.12</span></div>
   <div class="result"><p>Проверил работу отслеживания звонков в тестовом визите с метками поиска.</p><p class="review"><strong>Проверка</strong> Скрипт загрузился, но номер не подменился. Нужна проверка настроек.</p></div>
   <span class="refs">S06 · S09</span>
 </li>
-<li data-author="Claude" id="event-21">
+<li data-author="Claude" id="event-22">
   <div class="signature"><strong class="claude">Claude</strong>
     <span>15.12</span></div>
   <div class="result"><p>Выделил поисковые запросы на позициях с 4-й по 20-ю, по которым можно улучшить страницы.</p><p class="review"><strong class="codex">Codex</strong> 16.12 сверил 2 011 пар запросов и страниц и подтвердил выборку из 111 строк.</p></div>
   <span class="refs">S11 · R25</span>
 </li>
-<li data-author="Claude" id="event-22">
+<li data-author="Claude" id="event-23">
   <div class="signature"><strong class="claude">Claude</strong>
     <span>15.12</span></div>
   <div class="result"><p>Подготовил черновик списка врачей для Яндекса и отметил расхождения в контактах.</p><p class="review"><strong>Проверка</strong> Отправку отложили до уточнения состава команды и контактов.</p></div>
   <span class="refs">S12 · R16</span>
 </li>
-<li data-author="Codex" id="event-23">
+<li data-author="Codex" id="event-24">
   <div class="signature"><strong class="codex">Codex</strong>
     <span>14–15.12</span></div>
   <div class="result"><p>Исправил кнопки «Акции» и «Сайт», контакты и запись из статьи. Обновил метаданные десяти страниц, карточки каталога и 40 мобильных заголовков.</p><p class="review"><strong class="claude">Claude</strong> 15.12 подтвердил единый номер в ссылках для звонка. Подмена номера требует отдельной проверки.</p></div>
   <span class="refs">R03 · R04 · R05 · R23 · R27</span>
 </li>
-<li data-author="Codex" id="event-24">
+<li data-author="Codex" id="event-25">
   <div class="signature"><strong class="codex">Codex</strong>
     <span>14–15.12</span></div>
   <div class="result"><p>Исправил основной адрес Bellarti и настроил 50 перенаправлений.</p><p class="review"><strong class="claude">Claude</strong> 15.12 проверил первые 50 перенаправлений и основной адрес Bellarti. Нашёл пустую ссылку на другой странице.</p></div>
@@ -346,33 +352,33 @@
   <h2>План</h2>
   <p class="sec-lead">62 задачи в одном списке. Ссылки под задачами ведут к вкладу каждого автора. Для публикаций предусмотрены проверки через 7 и 28 дней.</p>
   <div class="legend">
-    <span class="tag t-pub">Опубликовано 12</span>
+    <span class="tag t-pub">Опубликовано 13</span>
     <span class="tag t-done">Готово 4</span>
     <span class="tag t-check">На проверке 16</span>
     <span class="tag t-work">В работе 9</span>
-    <span class="tag t-wait">Ждёт 6</span>
+    <span class="tag t-wait">Ждёт 5</span>
     <span class="tag t-plan">В плане 15</span>
   </div>
   <details class="card prio" open>
 <summary><span class="ptitle">Срочно</span><span class="pnote">реклама, адреса, контакты, учёт записей</span><span class="pcount">5/13</span></summary>
 <ul class="tasks">
 <li><span class="code">R01</span><span class="tname">Проверить рекламу удаления пигментации</span><span class="tag t-work">В работе</span></li>
-<li><span class="code">R02</span><span class="tname">Настроить 301 на страницу удаления пигментации<small class="credit">Вклад <a class="codex" href="#event-24">Codex</a></small></span><span class="tag t-check">На проверке</span></li>
-<li><span class="code">R03</span><span class="tname">Исправить кнопки «Акции» и «Сайт»<small class="credit">Вклад <a class="codex" href="#event-23">Codex</a></small></span><span class="tag t-done">Готово</span></li>
-<li><span class="code">R04</span><span class="tname">Исправить две ссылки записи из статьи<small class="credit">Вклад <a class="codex" href="#event-23">Codex</a></small></span><span class="tag t-done">Готово</span></li>
-<li><span class="code">R05</span><span class="tname">Установить единый номер клиники<small class="credit">Вклад <a class="codex" href="#event-23">Codex</a></small></span><span class="tag t-check">На проверке</span></li>
-<li><span class="code">R06</span><span class="tname">Исправить адрес страницы Bellarti<small class="credit">Вклад <a class="codex" href="#event-24">Codex</a></small></span><span class="tag t-check">На проверке</span></li>
+<li><span class="code">R02</span><span class="tname">Настроить 301 на страницу удаления пигментации<small class="credit">Вклад <a class="codex" href="#event-25">Codex</a></small></span><span class="tag t-check">На проверке</span></li>
+<li><span class="code">R03</span><span class="tname">Исправить кнопки «Акции» и «Сайт»<small class="credit">Вклад <a class="codex" href="#event-24">Codex</a></small></span><span class="tag t-done">Готово</span></li>
+<li><span class="code">R04</span><span class="tname">Исправить две ссылки записи из статьи<small class="credit">Вклад <a class="codex" href="#event-24">Codex</a></small></span><span class="tag t-done">Готово</span></li>
+<li><span class="code">R05</span><span class="tname">Установить единый номер клиники<small class="credit">Вклад <a class="codex" href="#event-24">Codex</a></small></span><span class="tag t-check">На проверке</span></li>
+<li><span class="code">R06</span><span class="tname">Исправить адрес страницы Bellarti<small class="credit">Вклад <a class="codex" href="#event-25">Codex</a></small></span><span class="tag t-check">На проверке</span></li>
 <li><span class="code">R07</span><span class="tname">Исправить общую запись из Яндекса</span><span class="tag t-work">В работе</span></li>
-<li><span class="code">S01</span><span class="tname">Убрать пустую ссылку tilda.ru/page/null на странице губ<small class="credit">Вклад <a class="claude" href="#event-13">Claude</a></small></span><span class="tag t-pub">Опубликовано</span></li>
-<li><span class="code">S03</span><span class="tname">Подготовить обезличенный публичный отчёт для владельцев<small class="credit">Вклад <a class="codex" href="#event-7">Codex</a> · <a class="claude" href="#event-19">Claude</a></small></span><span class="tag t-done">Готово</span></li>
-<li><span class="code">S06</span><span class="tname">Проверить коллтрекинг и цель звонка в браузере<small class="credit">Вклад <a class="claude" href="#event-20">Claude</a></small></span><span class="tag t-check">На проверке</span></li>
-<li><span class="code">S08</span><span class="tname">Блефаропластика — усилить позиции по основным запросам Яндекса<small class="credit">Вклад <a class="claude" href="#event-18">Claude</a></small></span><span class="tag t-pub">Опубликовано</span></li>
-<li><span class="code">S09</span><span class="tname">Наладить измерение записей и звонков<small class="credit">Вклад <a class="codex" href="#event-6">Codex</a> · <a class="claude" href="#event-20">Claude</a></small></span><span class="tag t-wait">Ждёт</span></li>
-<li><span class="code">S25</span><span class="tname">Убрать из публичного доступа две резервные копии страницы хирурга<small class="credit">Вклад <a class="codex" href="#event-4">Codex</a></small></span><span class="tag t-check">На проверке</span></li>
+<li><span class="code">S01</span><span class="tname">Убрать пустую ссылку tilda.ru/page/null на странице губ<small class="credit">Вклад <a class="claude" href="#event-14">Claude</a></small></span><span class="tag t-pub">Опубликовано</span></li>
+<li><span class="code">S03</span><span class="tname">Подготовить обезличенный публичный отчёт для владельцев<small class="credit">Вклад <a class="codex" href="#event-8">Codex</a> · <a class="claude" href="#event-20">Claude</a></small></span><span class="tag t-done">Готово</span></li>
+<li><span class="code">S06</span><span class="tname">Проверить коллтрекинг и цель звонка в браузере<small class="credit">Вклад <a class="claude" href="#event-21">Claude</a></small></span><span class="tag t-check">На проверке</span></li>
+<li><span class="code">S08</span><span class="tname">Блефаропластика — усилить позиции по основным запросам Яндекса<small class="credit">Вклад <a class="claude" href="#event-19">Claude</a></small></span><span class="tag t-pub">Опубликовано</span></li>
+<li><span class="code">S09</span><span class="tname">Наладить измерение записей и звонков<small class="credit">Вклад <a class="codex" href="#event-7">Codex</a> · <a class="claude" href="#event-21">Claude</a></small></span><span class="tag t-wait">Ждёт</span></li>
+<li><span class="code">S25</span><span class="tname">Убрать из публичного доступа две резервные копии страницы хирурга<small class="credit">Вклад <a class="codex" href="#event-5">Codex</a></small></span><span class="tag t-check">На проверке</span></li>
 </ul>
 </details>
   <details class="card prio">
-<summary><span class="ptitle">Важно</span><span class="pnote">цены и страницы услуг, специалисты, позиции</span><span class="pcount">10/37</span></summary>
+<summary><span class="ptitle">Важно</span><span class="pnote">цены и страницы услуг, специалисты, позиции</span><span class="pcount">11/37</span></summary>
 <ul class="tasks">
 <li><span class="code">R08</span><span class="tname">Сопоставить цели Метрики с записями SQNS</span><span class="tag t-work">В работе</span></li>
 <li><span class="code">R09</span><span class="tname">Разделить домены и объяснить динамику Яндекса</span><span class="tag t-work">В работе</span></li>
@@ -382,52 +388,52 @@
 <li><span class="code">R13</span><span class="tname">Свести общие и персональные цены на сайте</span><span class="tag t-work">В работе</span></li>
 <li><span class="code">R14</span><span class="tname">Сверить карточки с присланным списком специалистов</span><span class="tag t-plan">В плане</span></li>
 <li><span class="code">R15</span><span class="tname">Исправить внутренние ссылки из раздела о клинике</span><span class="tag t-check">На проверке</span></li>
-<li><span class="code">R16</span><span class="tname">Подготовить врачебный фид по правилам Яндекса<small class="credit">Вклад <a class="claude" href="#event-22">Claude</a></small></span><span class="tag t-work">В работе</span></li>
+<li><span class="code">R16</span><span class="tname">Подготовить врачебный фид по правилам Яндекса<small class="credit">Вклад <a class="claude" href="#event-23">Claude</a></small></span><span class="tag t-work">В работе</span></li>
 <li><span class="code">R17</span><span class="tname">Исправить адрес и описания услуг в Картах</span><span class="tag t-plan">В плане</span></li>
 <li><span class="code">R18</span><span class="tname">Сверить ПроДокторов и кабинет записи</span><span class="tag t-plan">В плане</span></li>
 <li><span class="code">R19</span><span class="tname">Сверить мессенджеры и старые переходы на запись</span><span class="tag t-check">На проверке</span></li>
 <li><span class="code">R20</span><span class="tname">Заменить заглушку на странице гипергидроза</span><span class="tag t-check">На проверке</span></li>
 <li><span class="code">R21</span><span class="tname">Разобрать 34 исключения LOW_DEMAND</span><span class="tag t-work">В работе</span></li>
 <li><span class="code">R22</span><span class="tname">Проверить три статьи без статуса и карту ленты</span><span class="tag t-check">На проверке</span></li>
-<li><span class="code">R23</span><span class="tname">Проверить и устранить горизонтальную прокрутку<small class="credit">Вклад <a class="codex" href="#event-23">Codex</a></small></span><span class="tag t-done">Готово</span></li>
+<li><span class="code">R23</span><span class="tname">Проверить и устранить горизонтальную прокрутку<small class="credit">Вклад <a class="codex" href="#event-24">Codex</a></small></span><span class="tag t-done">Готово</span></li>
 <li><span class="code">R24</span><span class="tname">Проверить загрузку главной и важных посадочных</span><span class="tag t-plan">В плане</span></li>
-<li><span class="code">R25</span><span class="tname">Разобрать запросы с показами без кликов<small class="credit">Вклад <a class="codex" href="#event-8">Codex</a> · <a class="claude" href="#event-21">Claude</a></small></span><span class="tag t-check">На проверке</span></li>
+<li><span class="code">R25</span><span class="tname">Разобрать запросы с показами без кликов<small class="credit">Вклад <a class="codex" href="#event-9">Codex</a> · <a class="claude" href="#event-22">Claude</a></small></span><span class="tag t-check">На проверке</span></li>
 <li><span class="code">R26</span><span class="tname">Уточнить спрос и распределить темы услуг</span><span class="tag t-plan">В плане</span></li>
 <li><span class="code">S04</span><span class="tname">Решить судьбу закрытых профилей трёх специалистов</span><span class="tag t-plan">В плане</span></li>
-<li><span class="code">S05</span><span class="tname">Добавить кликабельный номер на /contacts<small class="credit">Вклад <a class="claude" href="#event-13">Claude</a></small></span><span class="tag t-pub">Опубликовано</span></li>
+<li><span class="code">S05</span><span class="tname">Добавить кликабельный номер на /contacts<small class="credit">Вклад <a class="claude" href="#event-14">Claude</a></small></span><span class="tag t-pub">Опубликовано</span></li>
 <li><span class="code">S10</span><span class="tname">Заменить тяжёлый поиск по сайту в шапке</span><span class="tag t-plan">В плане</span></li>
-<li><span class="code">S11</span><span class="tname">Довести до топ-10 страницы, которые стоят на 8–20 месте<small class="credit">Вклад <a class="claude" href="#event-21">Claude</a></small></span><span class="tag t-work">В работе</span></li>
-<li><span class="code">S12</span><span class="tname">Единые контакты: телефон в SQNS и фиде врачей, ссылка на Яндекс Карты<small class="credit">Вклад <a class="claude" href="#event-22">Claude</a></small></span><span class="tag t-wait">Ждёт</span></li>
+<li><span class="code">S11</span><span class="tname">Довести до топ-10 страницы, которые стоят на 8–20 месте<small class="credit">Вклад <a class="claude" href="#event-22">Claude</a></small></span><span class="tag t-work">В работе</span></li>
+<li><span class="code">S12</span><span class="tname">Единые контакты: телефон в SQNS и фиде врачей, ссылка на Яндекс Карты<small class="credit">Вклад <a class="claude" href="#event-23">Claude</a></small></span><span class="tag t-wait">Ждёт</span></li>
 <li><span class="code">S13</span><span class="tname">Карточки клиники на Яндекс Картах и ПроДокторове: услуги и цены из прайса</span><span class="tag t-plan">В плане</span></li>
-<li><span class="code">S14</span><span class="tname">Страница хирурга: привести все цены к актуальному прайсу<small class="credit">Вклад <a class="claude" href="#event-16">Claude</a></small></span><span class="tag t-pub">Опубликовано</span></li>
-<li><span class="code">S15</span><span class="tname">Удаление сосудов: title под запросы, цены по прайсу, FAQ и разметка (тексты клиники возвращены в S22)<small class="credit">Вклад <a class="claude" href="#event-17">Claude</a></small></span><span class="tag t-pub">Опубликовано</span></li>
-<li><span class="code">S16</span><span class="tname">RSL-скульптурирование: программы из прайса, FAQ и разметка (тексты клиники возвращены в S22)<small class="credit">Вклад <a class="claude" href="#event-17">Claude</a></small></span><span class="tag t-pub">Опубликовано</span></li>
-<li><span class="code">S17</span><span class="tname">/korrektsiya-figury: привести цену Re&#x27;Forma и H1 «от 15 000» к прайсу (тексты клиники возвращены в S22)<small class="credit">Вклад <a class="claude" href="#event-15">Claude</a></small></span><span class="tag t-pub">Опубликовано</span></li>
-<li><span class="code">S19</span><span class="tname">RSL: заголовки H2 из S16 шире экрана на телефоне (горизонтальная прокрутка)<small class="credit">Вклад <a class="claude" href="#event-14">Claude</a></small></span><span class="tag t-pub">Опубликовано</span></li>
-<li><span class="code">S20</span><span class="tname">Morpheus 8: цены по прайсу, без заготовки «от X», 6 H2, кнопка записи после цен, разметка (тексты клиники возвращены в S22)<small class="credit">Вклад <a class="claude" href="#event-12">Claude</a></small></span><span class="tag t-pub">Опубликовано</span></li>
-<li><span class="code">S21</span><span class="tname">Пластика шеи: H1 и H2 под платизмопластику, этапы и внутренние ссылки, FAQ и разметка (тексты клиники сохранены)<small class="credit">Вклад <a class="claude" href="#event-11">Claude</a></small></span><span class="tag t-pub">Опубликовано</span></li>
-<li><span class="code">S22</span><span class="tname">Вернуть тексты клиники на четырёх страницах услуг<small class="credit">Вклад <a class="claude" href="#event-10">Claude</a></small></span><span class="tag t-pub">Опубликовано</span></li>
-<li><span class="code">S23</span><span class="tname">Лифтинг бровей: H1/H2 под запросы, цены по прайсу, этапы и ссылки, FAQ +3, разметка<small class="credit">Вклад <a class="claude" href="#event-9">Claude</a></small></span><span class="tag t-wait">Ждёт</span></li>
-<li><span class="code">S24</span><span class="tname">Липофилинг — общий тариф, заголовки и поисковые поля, этапы, ссылки, FAQ и разметка<small class="credit">Вклад <a class="claude" href="#event-9">Claude</a></small></span><span class="tag t-wait">Ждёт</span></li>
-<li><span class="code">S26</span><span class="tname">Развести кнопку записи и подпись врача на мобильном экране<small class="credit">Вклад <a class="claude" href="#event-2">Claude</a> · <a class="codex" href="#event-5">Codex</a></small></span><span class="tag t-wait">Ждёт</span></li>
-<li><span class="code">S27</span><span class="tname">Вести авторство и обмен проверками между Codex и Claude<small class="credit">Вклад <a class="claude" href="#event-0">Claude</a> · <a class="codex" href="#event-7">Codex</a></small></span><span class="tag t-check">На проверке</span></li>
+<li><span class="code">S14</span><span class="tname">Страница хирурга: привести все цены к актуальному прайсу<small class="credit">Вклад <a class="claude" href="#event-17">Claude</a></small></span><span class="tag t-pub">Опубликовано</span></li>
+<li><span class="code">S15</span><span class="tname">Удаление сосудов: title под запросы, цены по прайсу, FAQ и разметка (тексты клиники возвращены в S22)<small class="credit">Вклад <a class="claude" href="#event-18">Claude</a></small></span><span class="tag t-pub">Опубликовано</span></li>
+<li><span class="code">S16</span><span class="tname">RSL-скульптурирование: программы из прайса, FAQ и разметка (тексты клиники возвращены в S22)<small class="credit">Вклад <a class="claude" href="#event-18">Claude</a></small></span><span class="tag t-pub">Опубликовано</span></li>
+<li><span class="code">S17</span><span class="tname">/korrektsiya-figury: привести цену Re&#x27;Forma и H1 «от 15 000» к прайсу (тексты клиники возвращены в S22)<small class="credit">Вклад <a class="claude" href="#event-16">Claude</a></small></span><span class="tag t-pub">Опубликовано</span></li>
+<li><span class="code">S19</span><span class="tname">RSL: заголовки H2 из S16 шире экрана на телефоне (горизонтальная прокрутка)<small class="credit">Вклад <a class="claude" href="#event-15">Claude</a></small></span><span class="tag t-pub">Опубликовано</span></li>
+<li><span class="code">S20</span><span class="tname">Morpheus 8: цены по прайсу, без заготовки «от X», 6 H2, кнопка записи после цен, разметка (тексты клиники возвращены в S22)<small class="credit">Вклад <a class="claude" href="#event-13">Claude</a></small></span><span class="tag t-pub">Опубликовано</span></li>
+<li><span class="code">S21</span><span class="tname">Пластика шеи: H1 и H2 под платизмопластику, этапы и внутренние ссылки, FAQ и разметка (тексты клиники сохранены)<small class="credit">Вклад <a class="claude" href="#event-12">Claude</a></small></span><span class="tag t-pub">Опубликовано</span></li>
+<li><span class="code">S22</span><span class="tname">Вернуть тексты клиники на четырёх страницах услуг<small class="credit">Вклад <a class="claude" href="#event-11">Claude</a></small></span><span class="tag t-pub">Опубликовано</span></li>
+<li><span class="code">S23</span><span class="tname">Лифтинг бровей: H1/H2 под запросы, цены по прайсу, этапы и ссылки, FAQ +3, разметка<small class="credit">Вклад <a class="claude" href="#event-10">Claude</a></small></span><span class="tag t-wait">Ждёт</span></li>
+<li><span class="code">S24</span><span class="tname">Липофилинг — общий тариф, заголовки и поисковые поля, этапы, ссылки, FAQ и разметка<small class="credit">Вклад <a class="claude" href="#event-10">Claude</a></small></span><span class="tag t-wait">Ждёт</span></li>
+<li><span class="code">S26</span><span class="tname">Развести кнопку записи и подпись врача на мобильном экране<small class="credit">Вклад <a class="claude" href="#event-0">Claude</a> · <a class="codex" href="#event-6">Codex</a></small></span><span class="tag t-pub">Опубликовано</span></li>
+<li><span class="code">S27</span><span class="tname">Вести авторство и обмен проверками между Codex и Claude<small class="credit">Вклад <a class="claude" href="#event-1">Claude</a> · <a class="codex" href="#event-8">Codex</a></small></span><span class="tag t-check">На проверке</span></li>
 </ul>
 </details>
   <details class="card prio">
 <summary><span class="ptitle">Потом</span><span class="pnote">каталог, перелинковка, бренд, Google</span><span class="pcount">1/12</span></summary>
 <ul class="tasks">
-<li><span class="code">R27</span><span class="tname">Обновлять метаданные каталога по группам<small class="credit">Вклад <a class="codex" href="#event-23">Codex</a></small></span><span class="tag t-check">На проверке</span></li>
+<li><span class="code">R27</span><span class="tname">Обновлять метаданные каталога по группам<small class="credit">Вклад <a class="codex" href="#event-24">Codex</a></small></span><span class="tag t-check">На проверке</span></li>
 <li><span class="code">R28</span><span class="tname">Сверить 2ГИС и прочие каталоги</span><span class="tag t-plan">В плане</span></li>
 <li><span class="code">R29</span><span class="tname">Сверить сведения о клинике и разметку</span><span class="tag t-plan">В плане</span></li>
 <li><span class="code">R30</span><span class="tname">Доработать внутренние связи сайта</span><span class="tag t-work">В работе</span></li>
 <li><span class="code">R31</span><span class="tname">Дополнить проверку индексом Google</span><span class="tag t-plan">В плане</span></li>
 <li><span class="code">R32</span><span class="tname">Проверить потребность в новых посадочных</span><span class="tag t-plan">В плане</span></li>
 <li><span class="code">R33</span><span class="tname">Перепроверить обход и карточки после изменений</span><span class="tag t-check">На проверке</span></li>
-<li><span class="code">R34</span><span class="tname">Проверить эффект через 7 и 28 дней после каждой правки<small class="credit">Вклад <a class="codex" href="#event-8">Codex</a></small></span><span class="tag t-check">На проверке</span></li>
+<li><span class="code">R34</span><span class="tname">Проверить эффект через 7 и 28 дней после каждой правки<small class="credit">Вклад <a class="codex" href="#event-9">Codex</a></small></span><span class="tag t-check">На проверке</span></li>
 <li><span class="code">S02</span><span class="tname">Выровнять бренд в title и description: ReMe</span><span class="tag t-plan">В плане</span></li>
-<li><span class="code">S07</span><span class="tname">Проверить старые адреса блефаропластики и подбородка, разобрать два некорректных пути<small class="credit">Вклад <a class="claude" href="#event-3">Claude</a></small></span><span class="tag t-pub">Опубликовано</span></li>
+<li><span class="code">S07</span><span class="tname">Проверить старые адреса блефаропластики и подбородка, разобрать два некорректных пути<small class="credit">Вклад <a class="claude" href="#event-4">Claude</a></small></span><span class="tag t-pub">Опубликовано</span></li>
 <li><span class="code">S18</span><span class="tname">Страницы хирургии: цены, которых нет в прайсе</span><span class="tag t-plan">В плане</span></li>
-<li><span class="code">S28</span><span class="tname">Привести ссылки меню к основному адресу 3D-диагностики и проверить пункт меню закрытого каталога<small class="credit">Вклад <a class="claude" href="#event-1">Claude</a></small></span><span class="tag t-wait">Ждёт</span></li>
+<li><span class="code">S28</span><span class="tname">Привести ссылки меню к основному адресу 3D-диагностики и проверить пункт меню закрытого каталога<small class="credit">Вклад <a class="claude" href="#event-2">Claude</a></small></span><span class="tag t-wait">Ждёт</span></li>
 </ul>
 </details>
 </section>
