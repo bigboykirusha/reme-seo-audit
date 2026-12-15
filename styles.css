@@ -145,6 +145,7 @@ h3.sub { margin: 28px 0 12px; }
   .side-label, .side-foot { display: none; }
   .side nav { flex-direction: row; overflow-x: auto; scrollbar-width: none; min-width: 0; }
   .side nav::-webkit-scrollbar { display: none; }
+  .side nav { -webkit-mask-image: linear-gradient(90deg, #000 85%, transparent); mask-image: linear-gradient(90deg, #000 85%, transparent); padding-right: 24px; }
   .side nav a { white-space: nowrap; padding: 6px 10px; font-size: 14px; }
   html { scroll-padding-top: 64px; }
   .col { width: calc(100% - 32px); padding-top: 24px; }
