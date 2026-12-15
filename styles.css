@@ -1,5 +1,4 @@
-/* Re’Me · SEO-аудит. Вид как у интерфейса claude.ai: боковая панель, колонка как в чате,
-   карточки как артефакты, засечки в заголовках. Без внешних файлов и шрифтов. */
+/* Re’Me · Совместный отчёт Codex и Claude. Системные шрифты и встроенные SVG. */
 :root {
   --bg: #faf9f5;
   --side: #f5f4ed;
@@ -13,6 +12,7 @@
   --clay: #c6613f;
   --clay-ink: #a14a2b;
   --clay-soft: #f6e6dd;
+  --blue-ink: #315d9e;
   --serif: "Tiempos Headline", "Copernicus", ui-serif, "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
   --sans: "Styrene B", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
   --mono: ui-monospace, "SF Mono", "Cascadia Mono", Consolas, monospace;
@@ -41,7 +41,10 @@ main:focus { outline: none; }
 .who { display: flex; align-items: center; gap: 10px; padding: 6px 8px; }
 .who b { display: block; font-size: 14px; font-weight: 600; }
 .who span { display: block; font-size: 12px; color: var(--muted); }
-.mini { width: 28px; height: auto; flex: none; }
+.pair { display: flex; align-items: end; flex: none; gap: 4px; }
+.pair svg { display: block; height: auto; }
+.bot { width: 22px; }
+.crab { width: 24px; }
 
 .col { width: min(780px, 100% - 48px); margin: 0 auto; padding: 48px 0 0; }
 section { padding-top: 56px; }
@@ -54,16 +57,19 @@ h2 { font-size: clamp(25px, 3.2vw, 30px); margin-bottom: 6px; }
 h3 { font-size: 20px; margin-bottom: 8px; }
 h3.sub { margin: 28px 0 12px; }
 .sec-lead { color: var(--muted); margin: 0 0 20px; max-width: 64ch; }
-.kicker { margin: 0 0 6px; font-size: 13px; color: var(--muted); }
+.byline { margin: 4px 0 0; font-size: 15px; color: var(--ink-2); }
+.byline b { font-weight: 600; color: var(--clay-ink); }
+.byline b:first-of-type { color: var(--blue-ink); }
+.audit-date { margin: 2px 0 0; color: var(--muted); font-size: 13px; text-wrap: balance; }
 
 /* карточка как артефакт */
 .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); }
 
 /* первый экран */
-.greet { display: flex; align-items: center; gap: 20px; margin-bottom: 24px; }
-.pet { position: relative; width: 112px; flex: none; padding-bottom: 6px; }
-.crab { display: block; width: 112px; height: auto; }
-.shadow { position: absolute; left: 14px; right: 14px; bottom: 0; height: 6px; border-radius: 50%; background: rgba(20, 20, 19, .08); }
+.greet { display: flex; align-items: center; gap: 28px; margin-bottom: 24px; }
+.greet .pair { gap: 12px; }
+.greet .bot { width: 88px; }
+.greet .crab { width: 96px; }
 .composer { padding: 20px 22px 18px; border-radius: 20px; border-color: var(--line-2); }
 .composer p { margin: 0 0 16px; font-size: 17px; color: var(--ink-2); }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -73,18 +79,21 @@ h3.sub { margin: 28px 0 12px; }
 .chip.accent b { color: var(--clay-ink); }
 .note { margin: 14px 4px 0; font-size: 14px; color: var(--muted); }
 
-/* краб: шаги, моргание, лёгкое покачивание */
+/* Двигаются только персонажи на первом экране. */
 .legs.b { opacity: 0; }
-.hop { animation: bob 2.4s ease-in-out infinite; }
-.crab .legs.a { animation: step-a .9s steps(1) infinite; }
-.crab .legs.b { animation: step-b .9s steps(1) infinite; }
-.crab .eye { animation: blink 5s infinite; transform-box: fill-box; transform-origin: center; }
+.greet .cursor { animation: prompt 2.4s steps(1) infinite; }
+@keyframes prompt { 75% { opacity: .3; } }
+.greet .crab { animation: bob 2.4s ease-in-out infinite; }
+.greet .legs.a { animation: step-a .9s steps(1) infinite; }
+.greet .legs.b { animation: step-b .9s steps(1) infinite; }
+.greet .eye { animation: blink 5s infinite; transform-box: fill-box; transform-origin: center; }
 @keyframes bob { 50% { transform: translateY(-3px); } }
 @keyframes step-a { 50% { opacity: 0; } }
 @keyframes step-b { 0% { opacity: 0; } 50% { opacity: 1; } }
 @keyframes blink { 0%, 94%, 100% { transform: scaleY(1); } 97% { transform: scaleY(.15); } }
 @media (prefers-reduced-motion: reduce) {
-  .hop, .crab .legs.a, .crab .legs.b, .crab .eye { animation: none; }
+  .greet .cursor, .greet .crab, .greet .legs.a, .greet .legs.b, .greet .eye { animation: none; }
+  html { scroll-behavior: auto; }
 }
 
 /* темы аудита */
@@ -150,22 +159,26 @@ h3.sub { margin: 28px 0 12px; }
   html { scroll-padding-top: 64px; }
   .col { width: calc(100% - 32px); padding-top: 24px; }
 }
+@media (max-width: 600px) {
+  section.hero { padding-top: 8px; }
+  .greet { flex-direction: column; gap: 12px; text-align: center; margin-bottom: 20px; }
+  .greet .bot { width: 66px; }
+  .greet .crab { width: 72px; }
+}
 @media (max-width: 520px) {
-  .greet { gap: 14px; }
-  .pet, .crab { width: 72px; }
-  .brand .mini { width: 24px; }
   .composer { padding: 16px; }
   .composer p { font-size: 16px; }
   .topic { padding: 16px; }
   .timeline li, .dates li { grid-template-columns: 1fr; gap: 0; padding: 10px 16px; }
   .tasks { padding: 0 16px 8px; }
-  .tasks li { grid-template-columns: 1fr auto; }
+  .tasks li { grid-template-columns: minmax(0, 1fr) auto; }
+  .tasks .tname { overflow-wrap: anywhere; }
   .tasks .code { grid-column: 1 / -1; }
   .prio summary { flex-wrap: wrap; padding: 14px 16px; }
   .pnote { flex-basis: 100%; order: 3; }
 }
 @media print {
-  .side, .pet { display: none; }
+  .side, .pair { display: none; }
   .app { display: block; }
   .card { box-shadow: none; }
 }
