@@ -1,53 +1,227 @@
 <!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b4139">
-  <meta name="referrer" content="no-referrer">
-  <meta name="robots" content="noindex,nofollow">
-  <title>Re’Me — SEO-аудит и план на 90 дней</title>
-  <meta name="description" content="Аудит сайта reme-clinic.ru и публичных карточек клиники от 14 декабря 2026 года. Индексация, трафик, цены и план работ.">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%230b4139'/%3E%3Ctext x='11' y='36' font-size='35' font-family='Georgia' fill='%23d6f5dc'%3ER%3C/text%3E%3C/svg%3E">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f4f1ea">
+<title>Re’Me · SEO: итог на 15 декабря 2026</title>
+<meta name="description" content="Что сделано на reme-clinic.ru, что показали замеры и что ждёт решений. Состояние на 15 декабря 2026.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 15 9' shape-rendering='crispEdges'%3E%3Cg fill='%23d97757'%3E%3Crect x='2' width='11' height='3'/%3E%3Crect y='3' width='15' height='2'/%3E%3Crect x='2' y='5' width='11' height='2'/%3E%3Crect x='2' y='7' width='2' height='2'/%3E%3Crect x='5' y='7' width='2' height='2'/%3E%3Crect x='8' y='7' width='2' height='2'/%3E%3Crect x='11' y='7' width='2' height='2'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a href="#main" class="skip">К содержанию</a>
-  <header class="site-head">
-    <div class="wrap topbar">
-      <a class="logo" href="#overview" aria-label="Re’Me, обзор">Re<span>’</span>Me</a>
-      <nav aria-label="Разделы отчёта">
-        <a href="#overview">Обзор</a>
-        <a href="#audit">Аудит</a>
-        <a href="#plan" aria-label="План на 90 дней">План<span class="wide"> на 90 дней</span></a>
-        <a href="#data">Данные</a>
-        <a href="#flow">Клинике</a>
-      </nav>
-      <div class="utilities">
-        <button type="button" data-action="print" class="square" aria-label="Печатать или сохранить в PDF" title="Печатать или сохранить в PDF"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8V3h12v5M6 17H3V8h18v9h-3M6 13h12v8H6zM17 10.5h1"/></svg></button>
-        <a class="btn primary excel" download href="ReMe-Audit-2026-12-14.xlsx"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Скачать Excel</a>
+<a class="skip" href="#main">К содержанию</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#top">Re<span>’</span>Me</a>
+    <nav aria-label="Разделы">
+      <a href="#done">Сделано</a>
+      <a href="#audit">Замеры</a>
+      <a href="#tasks">Задачи</a>
+      <a href="#next">Дальше</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap" tabindex="-1">
+<section class="hero" id="top">
+  <div class="hero-text">
+    <p class="eyebrow">SEO и запись · reme-clinic.ru</p>
+    <h1>Что мы уже сделали и что дальше</h1>
+    <p class="lead">Итог на 15 декабря 2026. За два дня на сайте клиники исправлены контакты и ссылки записи, пять страниц переписаны по актуальному прайсу, а замеры показали, где реально лежит рост. Ниже всё по порядку: сделано, что показали цифры, какие задачи открыты и чего ждём от клиники.</p>
+    <dl class="stats">
+      <div><dt>Задач в плане</dt><dd>53</dd></div>
+      <div><dt>Закрыто или опубликовано</dt><dd>10</dd></div>
+      <div><dt>Ждут ответа клиники или владельца</dt><dd>3</dd></div>
+    </dl>
+  </div>
+  <aside class="pet" aria-label="Тамагочи">
+    <div class="shell">
+      <div class="screen" id="screen">
+        <div class="bubble" id="bubble" role="status" aria-live="polite">Привет! Я слежу за задачами.</div>
+        <div class="hearts" id="hearts" aria-hidden="true"></div>
+        <div class="stage" id="stage"><svg class="crab" viewBox="0 0 15 9" width="180" height="108" shape-rendering="crispEdges" role="img" aria-label="Пиксельный краб-тамагочи"><g class="bodyg" fill="currentColor"><rect x="2" y="0" width="11" height="3"/><rect x="0" y="3" width="15" height="2"/><rect x="2" y="5" width="11" height="2"/></g><g class="legs a" fill="currentColor"><rect x="2" y="7" width="2" height="2"/><rect x="8" y="7" width="2" height="2"/></g><g class="legs b" fill="currentColor"><rect x="5" y="7" width="2" height="2"/><rect x="11" y="7" width="2" height="2"/></g><g class="eyes" fill="#2b1810"><rect x="4" y="1" width="1" height="2"/><rect x="10" y="1" width="1" height="2"/></g></svg></div>
+        <div class="ground"></div>
+      </div>
+      <div class="meter" aria-label="Готовность плана 19 процентов">
+        <span>Готовность плана</span>
+        <div class="bar-bg"><div class="bar-fill" style="width:19%"></div></div>
+        <b>19%</b>
+      </div>
+      <div class="buttons">
+        <button type="button" data-pet="feed">Покормить</button>
+        <button type="button" data-pet="pet">Погладить</button>
+        <button type="button" data-pet="news">Что нового?</button>
       </div>
     </div>
-  </header>
-  <div class="wrap" id="warning" role="status"></div>
-  <main id="main" class="wrap" tabindex="-1">
-    <p>Загружаем отчёт Re’Me за 14 декабря 2026 года…</p>
-    <noscript>Для интерактивных таблиц включите JavaScript. Полный отчёт также доступен по кнопке «Скачать Excel».</noscript>
-  </main>
-  <footer class="wrap">
-    <div><strong>Re’Me</strong> <span>Москва, м. ЦСКА</span></div>
-    <a href="#data/sources">Методика и источники</a>
-    <span>Статусы на 15.12.2026</span>
-  </footer>
-  <dialog id="editor" aria-labelledby="dialog-title"></dialog>
-  <div role="status" id="toast"></div>
-  <div id="printout"></div>
-  <script src="data.js?v=1215-2"></script>
-  <script src="validation.js"></script>
-  <script src="core.js"></script>
-  <script src="report.js?v=1214-6"></script>
-  <script src="plan.js?v=1214-6"></script>
-  <script src="tables.js"></script>
-  <script src="app.js"></script>
+  </aside>
+</section>
+
+<section id="done">
+  <h2>Что сделано</h2>
+  <p class="sec-lead">Все правки на живом сайте согласованы владельцем в чате и записаны в журнал вместе с откатом. После каждой публикации страница проверена обходом, в браузере и отправлена на переобход в Яндекс Вебмастере.</p>
+  <ol class="timeline">
+    <li><time>12–14 декабря</time><h3>Первая выкладка</h3>
+      <p>Исправлены ссылки «Сайт» и «Акции», две ссылки записи в статье, адрес и canonical страницы Bellarti. На всех страницах с телефоном стоит один номер клиники. Настроены 50 редиректов: все отдают 301 и ведут на рабочий адрес. Обновлена мета десяти страниц и условие цели «клик по номеру» в Метрике.</p></li>
+    <li><time>15 декабря, утро</time><h3>Разбор и исходный срез</h3>
+      <p>Проверена вся выкладка и сняты исходные срезы Вебмастера и Метрики, чтобы потом честно сравнивать «до» и «после». Устаревшие цифры прежнего отчёта убраны, подробнее ниже.</p></li>
+    <li><time>15 декабря, 10:18</time><h3>Блефаропластика</h3>
+      <p>Новая версия страницы: цены по прайсу, блоки «Хирург», «Как проходит операция», «Восстановление», «Противопоказания», FAQ и разметка. На странице хирурга убраны старые цены блефаропластики.</p></li>
+    <li><time>15 декабря, 10:46</time><h3>Удаление сосудов и RSL</h3>
+      <p>Цены по прайсу, удалены фразы-обещания, добавлены понятные заголовки, FAQ и разметка для поиска.</p></li>
+    <li><time>15 декабря, 11:36</time><h3>Цены на странице хирурга</h3>
+      <p>47 карточек операций и процедур приведены к прайсу. Цены у 32 карточек, которых в прайсе нет, убраны. Спорные соответствия вынесены вопросами клинике.</p></li>
+    <li><time>15 декабря, 11:54</time><h3>Коррекция фигуры</h3>
+      <p>Программа Re’Forma по прайсу, заголовок первого экрана без «от 15 000», обещания удалены, новые title и description. Строки Re’Forma добавлены на страницу RSL.</p></li>
+    <li class="flag"><time>15 декабря, 12:07</time><h3>Найдено при проверке</h3>
+      <p>После правки заголовков на странице RSL на телефоне появилась горизонтальная прокрутка. Причина найдена, пакет исправления (S19) готов и ждёт решения владельца. Остальные страницы без переполнения.</p></li>
+  </ol>
+</section>
+
+<section id="audit">
+  <h2>Что показали замеры</h2>
+  <p class="sec-lead">Источники: кабинеты Яндекс Вебмастера и Метрики на 15 декабря. Яндекс и Google не суммируем. «ФАКТ» — цифра из кабинета, «ГИПОТЕЗА» — наш вывод, который ещё надо проверить.</p>
+  <div class="cards">
+    <article class="card"><span class="label fact">ФАКТ</span><h3>Яндекс не упал</h3>
+      <p>Сейчас около 51 клика в неделю. Столько же было с декабря 2024 по апрель 2025. Прошлогодние цифры выше из-за двух всплесков: весна 2025 и одна неделя октября 2025. Сравнение «−43% за год» сравнивает с всплесками и неверно.</p></article>
+    <article class="card"><span class="label fact">ФАКТ</span><h3>Показы растут, клики нет</h3>
+      <p>С середины октября показы выросли примерно вдвое, клики остались на уровне 40–70 в неделю. По небрендовым запросам за 28.11–11.12 было 5 092 показа и 55 кликов (CTR 1,1%). Основные показы идут со 2–3-й страницы выдачи.</p></article>
+    <article class="card"><span class="label hyp">ГИПОТЕЗА</span><h3>Нужны позиции, а не сниппеты</h3>
+      <p>Новые title не поднимут CTR, пока страница на 2–3-й странице. Ближе всего к топ-10: удаление сосудов, RSL, Morpheus 8, пластика шеи, липофилинг, брови. Поэтому следующая работа — довести эти страницы до топ-10.</p></article>
+    <article class="card"><span class="label fact">ФАКТ</span><h3>Бренд в порядке</h3>
+      <p>По запросу «reme» сайт на 1-й позиции, по «re me клиника» в среднем на 2,5. Бренд стабильно даёт 55–80 кликов в месяц. Написание бренда поиску не мешает, поэтому выравнивание названий понижено до P2.</p></article>
+    <article class="card warn"><span class="label fact">ФАКТ</span><h3>Записи почти не измеряются</h3>
+      <p>За 14.09–13.12 «Записаться» нажали в 57 визитах, у 45 из них нет внешнего источника, у 2 это поиск. Цель «Звонок» за два года сработала 19 раз, последний раз 15.06.2026. Коллтрекинг на сайте установлен, но подмены номера нет. Пока это не починено, рост записей можно показать только итогами клиники.</p></article>
+    <article class="card"><span class="label fact">ФАКТ</span><h3>Блефаропластика — новая цель</h3>
+      <p>В топ-10 страница была фактически только в мае 2025 на фоне общего всплеска, с ноября 2025 показов нет. Это не потеря позиций, а страница, которую надо выводить в выдачу заново. Спрос большой, санкций нет.</p></article>
+  </div>
+  <h3 class="sub">Поправки к прежней версии отчёта</h3>
+  <ul class="plain">
+    <li>«−43% кликов за год» и «302 → 192» убраны: это сравнение со всплесками и подсчёт по всему счётчику, а не по поиску.</li>
+    <li>Число «56 заявок на переобход» не подтверждено: в журнале 25 адресов. С 15.12 каждая заявка записывается с датой и статусом.</li>
+    <li>Для страницы RSL запись «переполнения по ширине нет» была неверной, поправка внесена в журнал, задача S19.</li>
+    <li>Таблицы Excel и CSV прежней версии убраны: цены и числа в них не сверены с актуальным прайсом.</li>
+  </ul>
+</section>
+
+<section id="tasks">
+  <h2>Задачи</h2>
+  <p class="sec-lead">Единый список из 53 задач. Статус меняется после проверки результата. Таблица собрана автоматически из рабочего списка проекта.</p>
+  <div class="legend">
+    <span class="tag t-pub">Опубликовано 5</span>
+    <span class="tag t-done">Готово 5</span>
+    <span class="tag t-check">На проверке 11</span>
+    <span class="tag t-work">В работе 7</span>
+    <span class="tag t-wait">Ждёт ответа 3</span>
+    <span class="tag t-plan">В плане 22</span>
+  </div>
+  <details class="prio" open>
+<summary><span class="ptitle">P0 · срочно</span><span class="pcount">4 из 12 закрыто</span></summary>
+<p class="note">Реклама, редиректы, контакты и измерение записей.</p>
+<div class="tablewrap"><table><thead><tr><th>Код</th><th>Задача</th><th>Статус</th></tr></thead><tbody>
+<tr><td class="code">R01</td><td>Проверить рекламу удаления пигментации</td><td><span class="tag t-work">В работе</span></td></tr>
+<tr><td class="code">R02</td><td>Настроить 301 на страницу удаления пигментации</td><td><span class="tag t-check">На проверке</span></td></tr>
+<tr><td class="code">R03</td><td>Исправить кнопки «Акции» и «Сайт»</td><td><span class="tag t-done">Готово</span></td></tr>
+<tr><td class="code">R04</td><td>Исправить две ссылки записи из статьи</td><td><span class="tag t-done">Готово</span></td></tr>
+<tr><td class="code">R05</td><td>Установить единый номер основной номер клиники</td><td><span class="tag t-check">На проверке</span></td></tr>
+<tr><td class="code">R06</td><td>Исправить адрес страницы Bellarti</td><td><span class="tag t-check">На проверке</span></td></tr>
+<tr><td class="code">R07</td><td>Исправить общую запись из Яндекса</td><td><span class="tag t-work">В работе</span></td></tr>
+<tr><td class="code">S01</td><td>Убрать пустую ссылку tilda.ru/page/null на странице губ</td><td><span class="tag t-plan">В плане</span></td></tr>
+<tr><td class="code">S03</td><td>Закрыть публичный отчёт и выпустить закрытый отчёт для владельцев</td><td><span class="tag t-work">В работе</span></td></tr>
+<tr><td class="code">S06</td><td>Проверить коллтрекинг и цель звонка в браузере</td><td><span class="tag t-done">Готово</span></td></tr>
+<tr><td class="code">S08</td><td>Блефаропластика: вывести страницу в выдачу Яндекса (новая цель, а не восстановление)</td><td><span class="tag t-pub">Опубликовано</span></td></tr>
+<tr><td class="code">S09</td><td>Наладить измерение записей и звонков</td><td><span class="tag t-plan">В плане</span></td></tr>
+</tbody></table></div>
+</details>
+  <details class="prio">
+<summary><span class="ptitle">P1 · важно</span><span class="pcount">6 из 30 закрыто</span></summary>
+<p class="note">Цены и страницы услуг, карточки специалистов, каталог, скорость, позиции.</p>
+<div class="tablewrap"><table><thead><tr><th>Код</th><th>Задача</th><th>Статус</th></tr></thead><tbody>
+<tr><td class="code">R08</td><td>Сопоставить цели Метрики с записями SQNS</td><td><span class="tag t-work">В работе</span></td></tr>
+<tr><td class="code">R09</td><td>Разделить домены и объяснить динамику Яндекса</td><td><span class="tag t-plan">В плане</span></td></tr>
+<tr><td class="code">R10</td><td>Разобрать девять неработающих правил Тильды</td><td><span class="tag t-check">На проверке</span></td></tr>
+<tr><td class="code">R11</td><td>Сверить битые адреса из Вебмастера и Метрики</td><td><span class="tag t-done">Готово</span></td></tr>
+<tr><td class="code">R12</td><td>Сверить 35 расхождений с прайсом</td><td><span class="tag t-plan">В плане</span></td></tr>
+<tr><td class="code">R13</td><td>Свести общие и персональные цены на сайте</td><td><span class="tag t-plan">В плане</span></td></tr>
+<tr><td class="code">R14</td><td>Сверить карточки с присланным списком специалистов</td><td><span class="tag t-plan">В плане</span></td></tr>
+<tr><td class="code">R15</td><td>Исправить внутренние ссылки из раздела о клинике</td><td><span class="tag t-check">На проверке</span></td></tr>
+<tr><td class="code">R16</td><td>Подготовить врачебный фид по правилам Яндекса</td><td><span class="tag t-work">В работе</span></td></tr>
+<tr><td class="code">R17</td><td>Исправить адрес и описания услуг в Картах</td><td><span class="tag t-plan">В плане</span></td></tr>
+<tr><td class="code">R18</td><td>Сверить ПроДокторов и кабинет записи</td><td><span class="tag t-plan">В плане</span></td></tr>
+<tr><td class="code">R19</td><td>Сверить мессенджеры и старые переходы на запись</td><td><span class="tag t-check">На проверке</span></td></tr>
+<tr><td class="code">R20</td><td>Заменить заглушку на странице гипергидроза</td><td><span class="tag t-check">На проверке</span></td></tr>
+<tr><td class="code">R21</td><td>Разобрать 34 исключения LOW_DEMAND</td><td><span class="tag t-work">В работе</span></td></tr>
+<tr><td class="code">R22</td><td>Проверить три статьи без статуса и карту ленты</td><td><span class="tag t-check">На проверке</span></td></tr>
+<tr><td class="code">R23</td><td>Проверить и устранить горизонтальную прокрутку</td><td><span class="tag t-done">Готово</span></td></tr>
+<tr><td class="code">R24</td><td>Проверить загрузку главной и важных посадочных</td><td><span class="tag t-plan">В плане</span></td></tr>
+<tr><td class="code">R25</td><td>Разобрать запросы с показами без кликов</td><td><span class="tag t-check">На проверке</span></td></tr>
+<tr><td class="code">R26</td><td>Уточнить спрос и распределить темы услуг</td><td><span class="tag t-plan">В плане</span></td></tr>
+<tr><td class="code">S04</td><td>Решить судьбу закрытых профилей трёх специалистов</td><td><span class="tag t-plan">В плане</span></td></tr>
+<tr><td class="code">S05</td><td>Добавить кликабельный номер на /contacts</td><td><span class="tag t-plan">В плане</span></td></tr>
+<tr><td class="code">S10</td><td>Заменить тяжёлый поиск по сайту в шапке</td><td><span class="tag t-plan">В плане</span></td></tr>
+<tr><td class="code">S11</td><td>Довести до топ-10 страницы, которые стоят на 8–20 месте</td><td><span class="tag t-plan">В плане</span></td></tr>
+<tr><td class="code">S12</td><td>Единые контакты: телефон в SQNS и фиде врачей, ссылка на Яндекс Карты</td><td><span class="tag t-wait">Ждёт ответа</span></td></tr>
+<tr><td class="code">S14</td><td>/pinegina: привести все цены к актуальному прайсу</td><td><span class="tag t-pub">Опубликовано</span></td></tr>
+<tr><td class="code">S13</td><td>Карточки клиники на Яндекс Картах и ПроДокторове: услуги и цены из прайса</td><td><span class="tag t-plan">В плане</span></td></tr>
+<tr><td class="code">S15</td><td>Удаление сосудов: title под запросы, цены по прайсу, без обещаний, FAQ и разметка</td><td><span class="tag t-pub">Опубликовано</span></td></tr>
+<tr><td class="code">S16</td><td>RSL-скульптурирование: программы из прайса, без обещаний, FAQ и разметка</td><td><span class="tag t-pub">Опубликовано</span></td></tr>
+<tr><td class="code">S17</td><td>/korrektsiya-figury: привести цену Re&#x27;Forma и H1 «от 15 000» к прайсу</td><td><span class="tag t-pub">Опубликовано</span></td></tr>
+<tr><td class="code">S19</td><td>RSL: заголовки H2 из S16 шире экрана на телефоне (горизонтальная прокрутка)</td><td><span class="tag t-wait">Ждёт ответа</span></td></tr>
+</tbody></table></div>
+</details>
+  <details class="prio">
+<summary><span class="ptitle">P2 · по мере сил</span><span class="pcount">0 из 11 закрыто</span></summary>
+<p class="note">Метаданные каталога, внутренние связи, бренд, Google.</p>
+<div class="tablewrap"><table><thead><tr><th>Код</th><th>Задача</th><th>Статус</th></tr></thead><tbody>
+<tr><td class="code">R27</td><td>Обновлять метаданные каталога по группам</td><td><span class="tag t-check">На проверке</span></td></tr>
+<tr><td class="code">R28</td><td>Сверить 2ГИС и прочие каталоги</td><td><span class="tag t-plan">В плане</span></td></tr>
+<tr><td class="code">R29</td><td>Сверить сведения о клинике и разметку</td><td><span class="tag t-plan">В плане</span></td></tr>
+<tr><td class="code">R30</td><td>Доработать внутренние связи сайта</td><td><span class="tag t-work">В работе</span></td></tr>
+<tr><td class="code">R31</td><td>Дополнить проверку индексом Google</td><td><span class="tag t-plan">В плане</span></td></tr>
+<tr><td class="code">R32</td><td>Проверить потребность в новых посадочных</td><td><span class="tag t-plan">В плане</span></td></tr>
+<tr><td class="code">R33</td><td>Перепроверить обход и карточки после изменений</td><td><span class="tag t-check">На проверке</span></td></tr>
+<tr><td class="code">R34</td><td>Проверить эффект через 7 и 28 дней после каждой правки</td><td><span class="tag t-plan">В плане</span></td></tr>
+<tr><td class="code">S02</td><td>Выровнять бренд в title и description: ReMe</td><td><span class="tag t-wait">Ждёт ответа</span></td></tr>
+<tr><td class="code">S07</td><td>Настроить два оставшихся редиректа</td><td><span class="tag t-plan">В плане</span></td></tr>
+<tr><td class="code">S18</td><td>Страницы хирургии: цены, которых нет в прайсе</td><td><span class="tag t-plan">В плане</span></td></tr>
+</tbody></table></div>
+</details>
+</section>
+
+<section id="next">
+  <h2>Дальше</h2>
+  <div class="two">
+    <div>
+      <h3>Ждём от владельца и клиники</h3>
+      <ul class="plain">
+        <li>Итоги записей по неделям за последние 90 дней, без данных пациентов. Сейчас это единственный надёжный счёт записей.</li>
+        <li>Доступ к настройкам онлайн-записи и коллтрекинга, чтобы передавать источник записи и звонков в Метрику.</li>
+        <li>Решение по исправлению заголовков RSL на телефоне (S19).</li>
+        <li>Ответы клиники на вопросы в пакетах публикаций: соответствие позиций прайса, акции, что входит в «всё включено», условия операций.</li>
+        <li>Что происходило весной 2025: реклама, PR или работа подрядчика. Это объяснит майский всплеск.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Контрольные даты</h3>
+      <ul class="dates">
+        <li><b>22 декабря</b> обход опубликованных страниц, статус переобхода, сниппеты</li>
+        <li><b>29 декабря</b> ранняя оценка: 15–28.12 против 1–14.12</li>
+        <li><b>12 января</b> страницы и правки на месте, индексация</li>
+        <li><b>23–26 января</b> сравнение «до и после» по страницам, равные окна без дня релиза</li>
+        <li><b>9–10 февраля</b> итог по правкам 14–15.12 с поправкой на праздники</li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="wrap foot">
+  <div><strong>Re<span>’</span>Me</strong> · Москва, м. ЦСКА</div>
+  <p>Состояние на 15 декабря 2026. Страница статическая, не меняет сайт клиники и её сервисы, не собирает данные и не загружает внешние файлы. В ней только агрегаты: без данных пациентов, паролей и внутренних идентификаторов.</p>
+</footer>
+<script src="pet.js"></script>
 </body>
 </html>
