@@ -171,6 +171,7 @@ details:last-child { border-bottom: 1px solid var(--line); }
 .sub { margin-top: 40px; }
 .dates li { display: grid; grid-template-columns: 105px 1fr; padding: 12px 0; border-top: 1px solid var(--line); }
 .dates b { color: var(--blue); }
+.dates .period { white-space: nowrap; }
 .foot { border-top: 1px solid var(--line); margin-top: 72px; padding: 24px 0; flex-wrap: wrap; }
 
 @media (max-width: 980px) {
