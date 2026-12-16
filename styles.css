@@ -90,7 +90,7 @@ main:has(section:not(#overview):target, section:not(#overview) :target) .skyline
 
 /* Авторство и проверка */
 .filters { min-width: 0; padding: 4px; border-radius: 30px; border: 1px solid var(--line); margin: 0; }
-:root:has(#changes:target, .filters a:target) { scroll-behavior: auto; }
+:root:has(#changes:target, .filters a:target, .task-return:target, .credit a:target) { scroll-behavior: auto; }
 .filters a { text-decoration: none; scroll-margin-top: 5px; padding: 8px 20px; text-align: center; border-radius: 24px; font-size: 14px; font-weight: 600; }
 .filters a:target, #changes:not(:has(#solo-work:target)) .filters:not(:has(:target)) a:first-child { background: var(--contrast); color: var(--inverse); }
 #solo-work:not(:target), #changes:has(#solo-work:target) :is(.sec-lead:not(#solo-work), li[data-peer]),
@@ -105,7 +105,12 @@ main:has(section:not(#overview):target, section:not(#overview) :target) .skyline
 .journal-return { padding-block: 12px; font-weight: 600; }
 #solo-work { scroll-margin-top: 72px; }
 .timeline li { display: grid; grid-template-columns: 18% 1fr 15%; gap: 2%; padding: 23px 0; border-top: 1px solid var(--line); }
-.timeline li:target { background: var(--surface); }
+.timeline li:target,.timeline li:has(.task-return:target),.tasks li:has(.credit a:target) {
+  background: var(--surface); margin-inline: -12px; padding-inline: 12px;
+}
+.tasks li:has(.credit a:target) { padding-inline: 16px; }
+.task-return { display: none; }
+.task-return:target { display: inline-block; scroll-margin-top: 112px; margin-top: 8px; padding: 6px 0; color: var(--blue); font-size: 14px; font-weight: 600; }
 .signature strong { display: flex; align-items: center; gap: 10px; font-size: 18px; }
 .signature strong::before { content: ""; width: 11px; height: 11px; background: currentColor; }
 .signature .claude::before { border-radius: 50%; }
@@ -179,7 +184,7 @@ details:last-child { border-bottom: 1px solid var(--line); }
 .code { font-size: 14px; color: var(--muted); }
 .tname { overflow-wrap: anywhere; }
 .credit { display: block; margin-top: 4px; }
-.credit a { margin-left: 4px; }
+.credit a { margin-left: 4px; scroll-margin-top: 180px; }
 .plain,.dates { margin: 22px 0 0; max-width: 78ch; }
 .plain li { padding: 9px 0 9px 22px; position: relative; }
 .plain li::before { content: ""; width: 6px; height: 6px; background: var(--rust); position: absolute; left: 0; top: 1.22em; }
@@ -265,7 +270,7 @@ details:last-child { border-bottom: 1px solid var(--line); }
   .bar nav a { padding: 7px 0; }
 }
 @media print {
-  .mast,.filters,.skyline,.journal-return,.plan-actions a { display: none; }
+  .mast,.filters,.skyline,.journal-return,.task-return:target,.plan-actions a { display: none; }
   .intro { display: block; }
   .timeline li { display: grid !important; break-inside: avoid; }
 }
