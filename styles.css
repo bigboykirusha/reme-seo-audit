@@ -140,6 +140,13 @@ details:last-child { border-bottom: 1px solid var(--line); }
 .stages .track { display: block; height: 8px; margin: 7px 0 4px; border: 1px solid var(--line); border-radius: 4px; background: var(--surface); overflow: hidden; }
 .stages .track span { display: block; height: 100%; background: var(--green); }
 .legend { flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+.open-filter { display: inline-flex; align-items: center; gap: 10px; padding: 10px 0; margin-bottom: 12px; font-size: 15px; font-weight: 600; cursor: pointer; }
+.open-filter input { width: 20px; height: 20px; margin: 0; accent-color: var(--blue); }
+.open-filter b { color: var(--blue); font-variant-numeric: tabular-nums; }
+.progress-rest { display: none; }
+#plan:has(#open-only:checked) :is(.legend .t-pub,.legend .t-done,.tasks li:has(.t-pub,.t-done),.progress-total,.windows) { display: none; }
+#plan:has(#open-only:checked) .pcount { display: block; }
+#plan:has(#open-only:checked) .progress-rest { display: inline; color: var(--blue); }
 .tag { display: inline-block; background: var(--surface); padding: 4px 10px; font-size: 13px; font-weight: 600; border-radius: 7px; white-space: nowrap; }
 .t-done,.t-pub { color: var(--green); }
 .t-check,.t-work { color: var(--blue); }
