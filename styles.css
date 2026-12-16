@@ -72,7 +72,9 @@ section + section { margin-top: clamp(58px,6vw,90px); }
 .names span { text-decoration: underline; text-underline-offset: 3px; color: #ffdfaf; font-size: max(12px, 2.6cqw); }
 .skyline:hover .names span { color: white; }
 .board { position: absolute; inset: 0; width: 100%; }
-.board .on { animation: light 400ms calc(600ms + var(--i) * 45ms) both; }
+@media (prefers-reduced-motion: no-preference) {
+  .board .on { animation: light 400ms calc(600ms + var(--i) * 45ms) both; }
+}
 @keyframes light { from { fill: #4a4767; } }
 .clouds { animation: drift 9s ease-in-out 2 alternate; }
 @keyframes drift { to { transform: translateX(6px); } }
@@ -90,7 +92,8 @@ main:has(section:not(#overview):target, section:not(#overview) :target) .skyline
 .filters { min-width: 0; padding: 4px; border-radius: 30px; border: 1px solid var(--line); margin: 0; }
 :root:has(#changes:target, .filters a:target) { scroll-behavior: auto; }
 .filters a { text-decoration: none; scroll-margin-top: 5px; padding: 8px 20px; text-align: center; border-radius: 24px; font-size: 14px; font-weight: 600; }
-.filters a:target, .filters:not(:has(:target)) a:first-child { background: var(--contrast); color: var(--inverse); }
+.filters a:target, #changes:not(:has(#solo-work:target)) .filters:not(:has(:target)) a:first-child { background: var(--contrast); color: var(--inverse); }
+#solo-work:not(:target), #changes:has(#solo-work:target) :is(.sec-lead:not(#solo-work), li[data-peer]),
 #changes:has(#claude-work:target) [data-author=Codex],
 #changes:has(#codex-work:target) [data-author=Claude],
 #changes:has(#peer-work:target) :is(.sec-lead, li:not([data-peer])) { display: none; }
@@ -98,6 +101,8 @@ main:has(section:not(#overview):target, section:not(#overview) :target) .skyline
 #changes:has(#peer-work:target) .handoff { display: flex; }
 .handoff svg { width: 180px; }
 .handoff span { display: block; }
+.handoff a, #solo-work a { display: inline-block; padding-block: 6px; color: var(--blue); }
+#solo-work { scroll-margin-top: 72px; }
 .timeline li { display: grid; grid-template-columns: 18% 1fr 15%; gap: 2%; padding: 23px 0; border-top: 1px solid var(--line); }
 .timeline li:target { background: var(--surface); }
 .signature strong { display: flex; align-items: center; gap: 10px; font-size: 18px; }
