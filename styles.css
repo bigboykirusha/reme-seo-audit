@@ -58,6 +58,7 @@ section + section { margin-top: clamp(58px,6vw,90px); }
 .date span { margin: 0 5px; }
 .facts { border-block: 1px solid var(--line); padding: 20px 0; justify-content: space-between; gap: 20px; color: var(--muted); font-size: 15px; }
 .facts b { color: var(--ink); margin-right: 5px; font-size: 17px; }
+.plan-link { text-decoration-color: var(--blue); text-decoration-thickness: 1px; }
 #changes { margin-top: clamp(40px,4vw,62px); }
 .sec-lead { max-width: 72ch; color: var(--muted); margin: 12px 0 26px; }
 
@@ -130,6 +131,11 @@ details:last-child { border-bottom: 1px solid var(--line); }
 .t-check,.t-work { color: var(--blue); }
 .t-wait { color: var(--rust); }
 .prio summary { grid-template-columns: 16% 1fr auto 22px; }
+.pcount { display: grid; grid-template-columns: auto 8ch; gap: 12px; align-items: center; text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.windows { --size: 7px; display: grid; grid-template-columns: repeat(13, var(--size)); grid-auto-rows: calc(var(--size) + 2px); gap: 3px; }
+.windows i { border: 1px solid var(--muted); }
+.windows i:not(.lit) { opacity: .8; }
+.windows .lit { border-color: var(--green); background: var(--green); }
 .tasks li { display: grid; grid-template-columns: 48px minmax(0,1fr) auto; gap: 14px; padding: 14px 4px; align-items: baseline; border-top: 1px solid var(--line); }
 .code { font-size: 14px; color: var(--muted); }
 .tname { overflow-wrap: anywhere; }
@@ -195,6 +201,8 @@ details:last-child { border-bottom: 1px solid var(--line); }
   .dates li { grid-template-columns: 87px 1fr; font-size: 15px; }
 }
 @media (max-width: 460px) {
+  .pcount { font-size: 14px; gap: 6px; }
+  .windows { --size: 5px; gap: 2px; }
   .mast { position: static; }
   :root { scroll-padding-top: 14px; }
   .bar nav { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; margin: 4px 0; }
