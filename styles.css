@@ -101,7 +101,8 @@ main:has(section:not(#overview):target, section:not(#overview) :target) .skyline
 #changes:has(#peer-work:target) .handoff { display: flex; }
 .handoff svg { width: 180px; }
 .handoff span { display: block; }
-.handoff a, #solo-work a { display: inline-block; padding-block: 6px; color: var(--blue); }
+.handoff a, #solo-work a, .journal-return { display: inline-block; padding-block: 6px; color: var(--blue); }
+.journal-return { padding-block: 12px; font-weight: 600; }
 #solo-work { scroll-margin-top: 72px; }
 .timeline li { display: grid; grid-template-columns: 18% 1fr 15%; gap: 2%; padding: 23px 0; border-top: 1px solid var(--line); }
 .timeline li:target { background: var(--surface); }
@@ -228,7 +229,7 @@ details:last-child { border-bottom: 1px solid var(--line); }
   .bar nav a { padding: 7px 0; }
 }
 @media print {
-  .mast,.filters,.skyline { display: none; }
+  .mast,.filters,.skyline,.journal-return { display: none; }
   .intro { display: block; }
   .timeline li { display: grid !important; break-inside: avoid; }
 }
