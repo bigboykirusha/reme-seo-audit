@@ -139,6 +139,21 @@ details:last-child { border-bottom: 1px solid var(--line); }
 .stages dd { margin: 0; }
 .stages .track { display: block; height: 8px; margin: 7px 0 4px; border: 1px solid var(--line); border-radius: 4px; background: var(--surface); overflow: hidden; }
 .stages .track span { display: block; height: 100%; background: var(--green); }
+.index-view { margin: 4px 0 16px; padding: 0; border: 0; font-size: 15px; }
+.index-view legend { padding: 0; color: var(--muted); }
+.index-view .days { display: flex; gap: 8px; margin: 6px 0; }
+.index-view label { display: flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 12px; border: 1px solid var(--line); border-radius: 8px; cursor: pointer; }
+.index-view label:has(:checked) { border-color: var(--green); background: var(--surface); }
+.index-view label:has(:focus-visible) { outline: 3px solid var(--blue); outline-offset: 2px; }
+.index-view input { accent-color: var(--green); }
+.index-view > p { margin-bottom: 8px; }
+.index-view:has([value="then"]:checked) > p.now, .index-view:has([value="now"]:checked) > p.then { display: none; }
+.houses { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px 20px; }
+.house { display: grid; gap: 4px; max-width: 100%; color: var(--muted); font-size: 14px; }
+.cells { display: flex; flex-wrap: wrap; gap: 3px; max-width: 205px; }
+.cells i { width: 13px; height: 16px; border: 1px solid var(--muted); border-radius: 2px; }
+.index-view:has([value="then"]:checked) .cells i.then, .index-view:has([value="now"]:checked) .cells i.now { border-color: var(--green); background: var(--green); }
+@media (prefers-reduced-motion: no-preference) { .cells i { transition: background-color 250ms, border-color 250ms; } }
 .legend { flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
 .plan-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 20px; margin-bottom: 12px; }
 .plan-actions a,.open-filter { display: inline-flex; align-items: center; gap: 10px; padding: 10px 0; font-size: 15px; font-weight: 600; }
