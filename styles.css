@@ -140,7 +140,10 @@ details:last-child { border-bottom: 1px solid var(--line); }
 .stages .track { display: block; height: 8px; margin: 7px 0 4px; border: 1px solid var(--line); border-radius: 4px; background: var(--surface); overflow: hidden; }
 .stages .track span { display: block; height: 100%; background: var(--green); }
 .legend { flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
-.open-filter { display: inline-flex; align-items: center; gap: 10px; padding: 10px 0; margin-bottom: 12px; font-size: 15px; font-weight: 600; cursor: pointer; }
+.plan-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 20px; margin-bottom: 12px; }
+.plan-actions a,.open-filter { display: inline-flex; align-items: center; gap: 10px; padding: 10px 0; font-size: 15px; font-weight: 600; }
+.plan-actions a { color: var(--blue); }
+.open-filter { cursor: pointer; }
 .open-filter input { width: 20px; height: 20px; margin: 0; accent-color: var(--blue); }
 .open-filter b { color: var(--blue); font-variant-numeric: tabular-nums; }
 .progress-rest { display: none; }
@@ -236,7 +239,7 @@ details:last-child { border-bottom: 1px solid var(--line); }
   .bar nav a { padding: 7px 0; }
 }
 @media print {
-  .mast,.filters,.skyline,.journal-return { display: none; }
+  .mast,.filters,.skyline,.journal-return,.plan-actions a { display: none; }
   .intro { display: block; }
   .timeline li { display: grid !important; break-inside: avoid; }
 }
