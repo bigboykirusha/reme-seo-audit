@@ -90,7 +90,7 @@ main:has(section:not(#overview):target, section:not(#overview) :target) .skyline
 
 /* Авторство и проверка */
 .filters { min-width: 0; padding: 4px; border-radius: 30px; border: 1px solid var(--line); margin: 0; }
-:root:has(#changes:target, .filters a:target, .task-return:target, .credit a:target) { scroll-behavior: auto; }
+:root:has(#changes:target, .filters a:target, .task-return:target, .credit a:target, .tasks li:target) { scroll-behavior: auto; }
 .filters a { text-decoration: none; scroll-margin-top: 5px; padding: 8px 20px; text-align: center; border-radius: 24px; font-size: 14px; font-weight: 600; }
 .filters a:target, #changes:not(:has(#solo-work:target)) .filters:not(:has(:target)) a:first-child { background: var(--contrast); color: var(--inverse); }
 #solo-work:not(:target), #changes:has(#solo-work:target) :is(.sec-lead:not(#solo-work), li[data-peer]),
@@ -105,10 +105,10 @@ main:has(section:not(#overview):target, section:not(#overview) :target) .skyline
 .journal-return { padding-block: 12px; font-weight: 600; }
 #solo-work { scroll-margin-top: 72px; }
 .timeline li { display: grid; grid-template-columns: 18% 1fr 15%; gap: 2%; padding: 23px 0; border-top: 1px solid var(--line); }
-.timeline li:target,.timeline li:has(.task-return:target),.tasks li:has(.credit a:target) {
+.timeline li:target,.timeline li:has(.task-return:target),.tasks li:target,.tasks li:has(.credit a:target) {
   background: var(--surface); margin-inline: -12px; padding-inline: 12px;
 }
-.tasks li:has(.credit a:target) { padding-inline: 16px; }
+.tasks li:target,.tasks li:has(.credit a:target) { padding-inline: 16px; }
 .task-return { display: none; }
 .task-return:target { display: inline-block; scroll-margin-top: 112px; margin-top: 8px; padding: 6px 0; color: var(--blue); font-size: 14px; font-weight: 600; }
 .signature strong { display: flex; align-items: center; gap: 10px; font-size: 18px; }
@@ -117,6 +117,8 @@ main:has(section:not(#overview):target, section:not(#overview) :target) .skyline
 .signature span,.refs,.review,.credit,.topic small,.foot,.small { color: var(--muted); font-size: 14px; }
 .signature span { display: block; margin-top: 5px; }
 .refs { text-align: right; }
+.refs a { display: inline-block; padding: 6px 0; text-decoration-color: var(--line); }
+.refs a:hover { text-decoration-color: currentColor; }
 .result { max-width: 68ch; }
 .result > p:first-child { font-size: 17px; font-weight: 500; letter-spacing: -.012em; }
 .review { margin-top: 8px; font-size: 15px; }
@@ -168,6 +170,9 @@ details:last-child { border-bottom: 1px solid var(--line); }
 .open-filter b { color: var(--blue); font-variant-numeric: tabular-nums; }
 .progress-rest { display: none; }
 #plan:has(#open-only:checked) :is(.legend .t-pub,.legend .t-done,.tasks li:has(.t-pub,.t-done),.progress-total,.windows) { display: none; }
+#plan:has(#open-only:checked) .tasks li:target { display: grid; }
+.linked-note { display: none; margin-top: 8px; color: var(--muted); font-size: 13px; }
+#plan:has(#open-only:checked) .tasks li:target .linked-note { display: block; }
 #plan:has(#open-only:checked) .pcount { display: block; }
 #plan:has(#open-only:checked) .progress-rest { display: inline; color: var(--blue); }
 .tag { display: inline-block; background: var(--surface); padding: 4px 10px; font-size: 13px; font-weight: 600; border-radius: 7px; white-space: nowrap; }
@@ -180,7 +185,7 @@ details:last-child { border-bottom: 1px solid var(--line); }
 .windows i { border: 1px solid var(--muted); }
 .windows i:not(.lit) { opacity: .8; }
 .windows .lit { border-color: var(--green); background: var(--green); }
-.tasks li { display: grid; grid-template-columns: 48px minmax(0,1fr) auto; gap: 14px; padding: 14px 4px; align-items: baseline; border-top: 1px solid var(--line); }
+.tasks li { display: grid; grid-template-columns: 48px minmax(0,1fr) auto; gap: 14px; padding: 14px 4px; align-items: baseline; border-top: 1px solid var(--line); scroll-margin-top: 112px; }
 .code { font-size: 14px; color: var(--muted); }
 .tname { overflow-wrap: anywhere; }
 .credit { display: block; margin-top: 4px; }
