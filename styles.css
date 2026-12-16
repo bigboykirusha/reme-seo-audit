@@ -187,6 +187,16 @@ details:last-child { border-bottom: 1px solid var(--line); }
 .dates li { display: grid; grid-template-columns: 105px 1fr; padding: 12px 0; border-top: 1px solid var(--line); }
 .dates b { color: var(--blue); }
 .dates .period { white-space: nowrap; }
+.dates li.next b { color: var(--rust); }
+.dates small { display: block; font-size: 12px; font-weight: 400; }
+.span { margin: 22px 0 0; max-width: 78ch; padding: 0 7px; }
+.track { position: relative; height: 14px; }
+.track::before { content: ""; position: absolute; left: 0; right: 0; top: 6px; height: 2px; background: var(--line); }
+.track i { position: absolute; top: 3.5px; width: 7px; height: 7px; margin-left: -3.5px; background: var(--paper); border: 2px solid var(--blue); padding: 0; box-sizing: border-box; }
+.track i.next { top: 1.5px; width: 11px; height: 11px; margin-left: -5.5px; background: var(--rust); border-color: var(--rust); }
+.months { position: relative; height: 22px; margin-top: 4px; font-size: 13px; color: var(--muted); }
+.months span { position: absolute; white-space: nowrap; }
+@media (forced-colors: active) { .track::before, .track i.next { background: CanvasText; } }
 .foot { border-top: 1px solid var(--line); margin-top: 72px; padding: 24px 0; flex-wrap: wrap; }
 
 @media (max-width: 980px) {
