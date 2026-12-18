@@ -188,6 +188,8 @@ details:last-child { border-bottom: 1px solid var(--line); }
 .tasks li { display: grid; grid-template-columns: 48px minmax(0,1fr) auto; gap: 14px; padding: 14px 4px; align-items: baseline; border-top: 1px solid var(--line); scroll-margin-top: 112px; }
 .code { font-size: 14px; color: var(--muted); }
 .tname { overflow-wrap: anywhere; }
+.next-step { display: block; margin-top: 5px; color: var(--muted); font-size: 15px; line-height: 1.5; }
+#remaining { scroll-margin-top: 112px; }
 .credit { display: block; margin-top: 4px; }
 .credit a { margin-left: 4px; scroll-margin-top: 180px; }
 .plain,.dates { margin: 22px 0 0; max-width: 78ch; }
